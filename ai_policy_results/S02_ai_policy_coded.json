@@ -1,0 +1,85 @@
+{
+  "syllabus_id": "S02",
+  "rules_source": "/Users/abim/Downloads/generative_agents_experiment/ai_policy_rules.csv",
+  "model": "qwen3.5:9b",
+  "generated_utc": "2026-12-08T14:17:25.437155+00:00",
+  "source_text": "Since analytical, and critical thinking skills are part of the learning outcomes of this course, all assignments are best done individually, \nonly seeking guidance (and not full solutions) from course staff like TAs and the instructor. Developing strong competencies in these areas \nwill prepare you for future coursework and a competitive workplace. \n\nFor exams: students may not have another person or entity complete any substantive portion of the assignment. \nTherefore, using AI-generated work in whole or in part (even for reference) is prohibited on any exam, will be identified as plagiarism,\nand will be reported as a violation to the Office of Academic Integrity. Use of AI-generated work applies to extensions and other add-ins \nto apps (for example, many code editors now have AI-assistive technology extensions that can generate code as you write it). \nThese are the same as going directly to ChatGPT or similar tool. See the Exam section above.  \n\nFor HW/Portfolio: While we dissuade the use of AI-generated work, it is permissible and no penalties will be applied if the \nguidelines described in the relevant HW and Portfolio sections are followed (citations, checkboxes, etc.). See the HW section above. ",
+  "analysis": {
+    "classifications": {
+      "AI-01": {
+        "values": [
+          "Present"
+        ],
+        "evidence": [
+          "using AI-generated work in whole or in part (even for reference) is prohibited on any exam, will be identified as plagiarism,"
+        ]
+      },
+      "AI-02": {
+        "values": [
+          "mixed by activity"
+        ],
+        "evidence": [
+          "For exams: students may not have another person or entity complete any substantive portion of the assignment.",
+          "Therefore, using AI-generated work in whole or in part (even for reference) is prohibited on any exam",
+          "For HW/Portfolio: While we dissuade the use of AI-generated work, it is permissible and no penalties will be applied if the guidelines described in the relevant HW and Portfolio sections are followed"
+        ]
+      },
+      "AI-03": {
+        "values": [
+          "Activity-specific rules stated"
+        ],
+        "evidence": [
+          "For exams: students may not have another person or entity complete any substantive portion of the assignment.",
+          "Therefore, using AI-generated work in whole or in part (even for reference) is prohibited on any exam",
+          "For HW/Portfolio: While we dissuade the use of AI-generated work, it is permissible and no penalties will be applied if the guidelines described in the relevant HW and Portfolio sections are followed"
+        ]
+      },
+      "AI-04a": {
+        "values": [
+          "not stated"
+        ],
+        "evidence": []
+      },
+      "AI-04b": {
+        "values": [
+          "Citation",
+          "tool names"
+        ],
+        "evidence": [
+          "citations, checkboxes, etc.",
+          "Use of AI-generated work applies to extensions and other add-ins to apps (for example, many code editors now have AI-assistive technology extensions that can generate code as you write it). These are the same as going directly to ChatGPT or similar tool."
+        ]
+      },
+      "AI-05a": {
+        "values": [
+          "not stated"
+        ],
+        "evidence": []
+      },
+      "AI-05b": {
+        "values": [
+          "not stated"
+        ],
+        "evidence": []
+      },
+      "AI-06": {
+        "values": [
+          "referenced university policy",
+          "Explicit consequence"
+        ],
+        "evidence": [
+          "will be identified as plagiarism, and will be reported as a violation to the Office of Academic Integrity.",
+          "no penalties will be applied"
+        ]
+      }
+    }
+  },
+  "validation_errors": [
+    "AI-02: quotation not found verbatim in source: 'For HW/Portfolio: While we dissuade the use of AI-generated work,'",
+    "AI-03: quotation not found verbatim in source: 'For HW/Portfolio: While we dissuade the use of AI-generated work,'",
+    "AI-04b: quotation not found verbatim in source: 'Use of AI-generated work applies to extensions and other add-ins '",
+    "AI-06: quotation not found verbatim in source: 'will be identified as plagiarism, and will be reported as a viola'"
+  ],
+  "schema_and_quote_valid": false,
+  "repair_attempts": 1
+}

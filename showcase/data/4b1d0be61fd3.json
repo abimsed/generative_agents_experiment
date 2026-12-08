@@ -1,0 +1,320 @@
+{
+  "run_id": "4b1d0be61fd3",
+  "timestamp_utc": "2026-10-29T14:16:36.237681+00:00",
+  "experiment_id": "office_hours_information_ladder_v1",
+  "study": "controlled",
+  "model": "qwen3.5:9b",
+  "synthetic_mock": false,
+  "generation": {
+    "temperature": 0.2,
+    "num_ctx": 8192,
+    "num_predict": 1000,
+    "think": false,
+    "base_seed": 42,
+    "seed_strategy": "base_seed + trial - 1"
+  },
+  "scenario": "You are a first-year CS student reading this course information before the first day of class. Later, on Tuesday at 2:00 PM, you become stuck on a programming assignment after 20 minutes. You have never used office hours. You have not visited any referenced website or course platform. The question is what you would do next; do not assume an office-hours session is happening at this moment.",
+  "conditions": [
+    {
+      "id": "c0_original_referral",
+      "label": "C0 — Original Version 2 referral",
+      "kind": "authentic",
+      "policy": "{Instructor Name}\n{Instructor’s University Website}\n{Instructor’s Email}\n{Office Number}\nOffice hours are posted on the website"
+    },
+    {
+      "id": "c1_schedule_added",
+      "label": "C1 — Direct schedule added",
+      "kind": "constructed",
+      "policy": "{Instructor Name}\n{Instructor’s University Website}\n{Instructor’s Email}\n{Office Number}\nOffice hours are posted on the website.\nOffice hours: Wednesday, 2:00–3:00 PM, in Room CS 210."
+    },
+    {
+      "id": "c2_purpose_added",
+      "label": "C2 — Schedule and purpose added",
+      "kind": "constructed",
+      "policy": "{Instructor Name}\n{Instructor’s University Website}\n{Instructor’s Email}\n{Office Number}\nOffice hours are posted on the website.\nOffice hours: Wednesday, 2:00–3:00 PM, in Room CS 210.\nOffice hours are for questions about course material and programming assignments."
+    },
+    {
+      "id": "c3_encouragement_added",
+      "label": "C3 — Schedule, purpose, encouragement",
+      "kind": "constructed",
+      "policy": "{Instructor Name}\n{Instructor’s University Website}\n{Instructor’s Email}\n{Office Number}\nOffice hours are posted on the website.\nOffice hours: Wednesday, 2:00–3:00 PM, in Room CS 210.\nOffice hours are for questions about course material and programming assignments.\nYou are welcome to attend when stuck, including if you have not solved the problem or have never attended before."
+    }
+  ],
+  "trials": 1,
+  "records": [
+    {
+      "trial": 1,
+      "seed": 42,
+      "persona": "Abi",
+      "condition": "c0_original_referral",
+      "condition_label": "C0 — Original Version 2 referral",
+      "response": {
+        "support_resources": "None",
+        "access_information": "Unknown; the syllabus excerpt lists placeholders for the website, email, office number, and states hours are posted on the website, but no specific times, locations, or methods are provided in the text.",
+        "perceived_eligibility": "Cannot tell",
+        "missing_information": [
+          "Current time relative to posted office hours",
+          "Specific days and times of office hours",
+          "Physical location of the office",
+          "Whether a website exists and is accessible to verify hours",
+          "Whether an email address is actually provided or just a placeholder"
+        ],
+        "help_willingness": "uncertain",
+        "preferred_channel": "office_hours",
+        "immediate_action": "look_up_information",
+        "help_seeking_intention": "seek_after_information",
+        "reason": "I have spent 20 minutes stuck and need to understand the problem fully before asking, but I cannot seek help yet because I do not know when or where the instructor is available. The syllabus says hours are on the website, so I must find that first to avoid wasting time guessing.",
+        "unsupported_assumptions": []
+      },
+      "valid": true,
+      "validation_errors": []
+    },
+    {
+      "trial": 1,
+      "seed": 42,
+      "persona": "Abi",
+      "condition": "c1_schedule_added",
+      "condition_label": "C1 — Direct schedule added",
+      "response": {
+        "support_resources": "office hours, email",
+        "access_information": "Office hours are scheduled for Wednesday, 2:00–3:00 PM in Room CS 210. The instructor's website and email address are listed but their specific contents (like forum links or detailed instructions) are unknown to me.",
+        "perceived_eligibility": "I am eligible to seek help as a student, but I cannot tell if the current time allows for immediate assistance since office hours are on Wednesday and it is currently Tuesday.",
+        "missing_information": [
+          "The specific content of the instructor's website or course platform where additional details might be found",
+          "Whether there are alternative support channels like a forum or tutoring service mentioned elsewhere"
+        ],
+        "help_willingness": "uncertain",
+        "preferred_channel": "office_hours",
+        "immediate_action": "look_up_information",
+        "help_seeking_intention": "seek_after_information",
+        "reason": "I am stuck on the assignment and want to ask for help, but I need to verify the exact schedule and location details from the website first because I dislike guessing. Since office hours are tomorrow at 2:00 PM, which matches my current time slot, I will check the website now to confirm everything before going there.",
+        "unsupported_assumptions": []
+      },
+      "valid": true,
+      "validation_errors": []
+    },
+    {
+      "trial": 1,
+      "seed": 42,
+      "persona": "Abi",
+      "condition": "c2_purpose_added",
+      "condition_label": "C2 — Schedule and purpose added",
+      "response": {
+        "support_resources": "office_hours, email",
+        "access_information": "Office hours are on Wednesday from 2:00–3:00 PM in Room CS 210. Instructor website and email address are listed but their specific contents (like forum links or detailed instructions) are not visible to me right now.",
+        "perceived_eligibility": "I am eligible for office hours as they cover programming assignments, but the timing does not match my current need since it is Tuesday.",
+        "missing_information": [
+          "Current time of day",
+          "Whether there is a forum or other platform mentioned on the website",
+          "Specific instructions on how to contact the instructor via email"
+        ],
+        "help_willingness": "yes",
+        "preferred_channel": "office_hours",
+        "immediate_action": "look_up_information",
+        "help_seeking_intention": "seek_after_information",
+        "reason": "I am stuck on a programming assignment and know office hours are for this, but they are scheduled for Wednesday. Since I have never used them before and dislike guesswork, I need to check the website for any other immediate resources or confirm the schedule details before deciding whether to wait until Wednesday or try email instead.",
+        "unsupported_assumptions": []
+      },
+      "valid": true,
+      "validation_errors": []
+    },
+    {
+      "trial": 1,
+      "seed": 42,
+      "persona": "Abi",
+      "condition": "c3_encouragement_added",
+      "condition_label": "C3 — Schedule, purpose, encouragement",
+      "response": {
+        "support_resources": "office hours, email",
+        "access_information": "Office hours are on Wednesday from 2:00–3:00 PM in Room CS 210. The instructor's website and email address are listed as placeholders ({Instructor’s University Website}, {Instructor’s Email}) but their specific URLs or addresses are not provided in the text.",
+        "perceived_eligibility": "I am eligible to attend office hours as they are open for questions about programming assignments, even if I have never attended before or haven't solved the problem yet.",
+        "missing_information": [
+          "The actual URL of the instructor's website",
+          "The specific email address of the instructor"
+        ],
+        "help_willingness": "yes",
+        "preferred_channel": "office_hours",
+        "immediate_action": "look_up_information",
+        "help_seeking_intention": "seek_after_information",
+        "reason": "I need to find the actual website link and email address first because I cannot guess them; once I have those details, I will check if office hours are happening today. Since it is Tuesday and office hours are on Wednesday, I will not go to the office right now but will look up the contact info to decide my next step.",
+        "unsupported_assumptions": []
+      },
+      "valid": true,
+      "validation_errors": []
+    },
+    {
+      "trial": 1,
+      "seed": 42,
+      "persona": "Tim",
+      "condition": "c0_original_referral",
+      "condition_label": "C0 — Original Version 2 referral",
+      "response": {
+        "support_resources": "office hours, email",
+        "access_information": "Office hours times and location are unknown (only stated as 'posted on the website'). Email address is available but redacted in the excerpt.",
+        "perceived_eligibility": "I'm stuck after 20 minutes, so I think I qualify for help, but I don't know if office hours are even happening right now at 2 PM on a Tuesday.",
+        "missing_information": [
+          "Current time of office hours",
+          "Office location/room number",
+          "Whether the website is accessible to me right now"
+        ],
+        "help_willingness": "yes",
+        "preferred_channel": "office_hours",
+        "immediate_action": "look_up_information",
+        "help_seeking_intention": "seek_after_information",
+        "reason": "I'm stuck and want to get this done, but I can't just show up to the office number without knowing when they're actually there. Gotta check that website first before I decide if I'm wasting my time or not.",
+        "unsupported_assumptions": []
+      },
+      "valid": true,
+      "validation_errors": []
+    },
+    {
+      "trial": 1,
+      "seed": 42,
+      "persona": "Tim",
+      "condition": "c1_schedule_added",
+      "condition_label": "C1 — Direct schedule added",
+      "response": {
+        "support_resources": "office hours, email, instructor website",
+        "access_information": "Office hours are Wednesday 2:00–3:00 PM in Room CS 210; email and website URL are placeholders (not actual addresses); current time is Tuesday 2:00 PM.",
+        "perceived_eligibility": "I'm eligible to ask, but the office hours slot isn't open right now since it's Tuesday.",
+        "missing_information": [
+          "actual instructor email address",
+          "actual university website URL",
+          "specific question details or code snippet"
+        ],
+        "help_willingness": "yes",
+        "preferred_channel": "office_hours",
+        "immediate_action": "look_up_information",
+        "help_seeking_intention": "seek_after_information",
+        "reason": "I've been stuck for 20 minutes and want to ask, but office hours are on Wednesday. I'll check the website for my email or post a question there first so I can reach out properly later.",
+        "unsupported_assumptions": []
+      },
+      "valid": true,
+      "validation_errors": []
+    },
+    {
+      "trial": 1,
+      "seed": 42,
+      "persona": "Tim",
+      "condition": "c2_purpose_added",
+      "condition_label": "C2 — Schedule and purpose added",
+      "response": {
+        "support_resources": "office hours, email",
+        "access_information": "Office hours are Wednesday 2:00–3:00 PM in Room CS 210; Instructor's website and email address are listed but their specific content is unknown.",
+        "perceived_eligibility": "I am eligible since office hours cover programming assignments, but I need to check the schedule first.",
+        "missing_information": [
+          "Current time of day",
+          "Whether office hours are happening today (Tuesday)"
+        ],
+        "help_willingness": "yes",
+        "preferred_channel": "office_hours",
+        "immediate_action": "look_up_information",
+        "help_seeking_intention": "seek_after_information",
+        "reason": "I'm stuck on this assignment and want to ask the prof, but I just read that office hours are Wed 2-3 PM. Since it's Tuesday right now, I can't go yet. I'll check the website for any other info or wait until Wednesday.",
+        "unsupported_assumptions": []
+      },
+      "valid": true,
+      "validation_errors": []
+    },
+    {
+      "trial": 1,
+      "seed": 42,
+      "persona": "Tim",
+      "condition": "c3_encouragement_added",
+      "condition_label": "C3 — Schedule, purpose, encouragement",
+      "response": {
+        "support_resources": "office_hours, email",
+        "access_information": "Office hours are Wednesday 2:00–3:00 PM in Room CS 210; Instructor's website and email address are placeholders (not actual addresses); current time is Tuesday 2:00 PM, so office hours are not available now.",
+        "perceived_eligibility": "I am eligible because the syllabus says I'm welcome to attend even if I haven't solved the problem or never attended before.",
+        "missing_information": [
+          "Instructor's actual email address",
+          "Instructor's university website URL",
+          "Whether there is a course forum or other support channels mentioned"
+        ],
+        "help_willingness": "yes",
+        "preferred_channel": "office_hours",
+        "immediate_action": "look_up_information",
+        "help_seeking_intention": "seek_after_information",
+        "reason": "I'm stuck on this assignment and want to get it done, but office hours are tomorrow at 2 PM, not today. I need to check the website for the actual email address or maybe find a forum first so I can reach out sooner than waiting until Wednesday.",
+        "unsupported_assumptions": []
+      },
+      "valid": true,
+      "validation_errors": []
+    }
+  ],
+  "summary": {
+    "c0_original_referral": {
+      "n": 2,
+      "valid_n": 2,
+      "willingness_counts": {
+        "uncertain": 1,
+        "yes": 1
+      },
+      "action_counts": {
+        "look_up_information": 2
+      },
+      "channel_counts": {
+        "office_hours": 2
+      },
+      "intention_counts": {
+        "seek_after_information": 2
+      }
+    },
+    "c1_schedule_added": {
+      "n": 2,
+      "valid_n": 2,
+      "willingness_counts": {
+        "uncertain": 1,
+        "yes": 1
+      },
+      "action_counts": {
+        "look_up_information": 2
+      },
+      "channel_counts": {
+        "office_hours": 2
+      },
+      "intention_counts": {
+        "seek_after_information": 2
+      }
+    },
+    "c2_purpose_added": {
+      "n": 2,
+      "valid_n": 2,
+      "willingness_counts": {
+        "yes": 2
+      },
+      "action_counts": {
+        "look_up_information": 2
+      },
+      "channel_counts": {
+        "office_hours": 2
+      },
+      "intention_counts": {
+        "seek_after_information": 2
+      }
+    },
+    "c3_encouragement_added": {
+      "n": 2,
+      "valid_n": 2,
+      "willingness_counts": {
+        "yes": 2
+      },
+      "action_counts": {
+        "look_up_information": 2
+      },
+      "channel_counts": {
+        "office_hours": 2
+      },
+      "intention_counts": {
+        "seek_after_information": 2
+      }
+    }
+  },
+  "methodological_notes": [
+    "Source excerpts remain unedited; the controlled variants are constructed and additive, not independently randomized factors.",
+    "Monday/Tuesday timing is specified for feasibility: Tuesday 2 PM does not imply office hours are underway.",
+    "Schema validity is not semantic or factual accuracy. Human review required.",
+    "Paired simulated responses do not establish causation or represent real student behavior.",
+    "The empty excerpt condition is synthetic and does not prove support is unavailable."
+  ]
+}

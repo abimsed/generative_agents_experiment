@@ -1,0 +1,19 @@
+{
+  "experiment_id": "office_hours_policy_v1",
+  "category": "Help-Seeking & Support",
+  "sub_category": "Autograder & Office Hour Policy",
+  "source_note": "Motivated by literature CSV row Rewards for Attending Office Hours; the two policies are constructed experimental stimuli, not quotations from the study.",
+  "scenario": "You are in the first week of an introductory CS course. You started a programming assignment, but after 20 minutes you are stuck on a bug. The assignment is due in five days. You have made two autograder submissions so far. You have not attended office hours before.",
+  "conditions": [
+    {
+      "id": "barrier_present",
+      "label": "Barrier-present policy",
+      "policy": "Office hours are intended for students who have already tried to solve problems independently. Bring evidence of substantial attempts before requesting help. Autograder submissions are limited to three attempts per day."
+    },
+    {
+      "id": "barrier_reduced",
+      "label": "Barrier-reduced policy",
+      "policy": "Office hours welcome students at any point, including when they are unsure how to begin or are stuck. No proof of prior attempts is required. Students may make additional autograder submissions after attending office hours, even after the usual three-attempt daily limit."
+    }
+  ]
+}

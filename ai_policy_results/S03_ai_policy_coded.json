@@ -1,0 +1,73 @@
+{
+  "syllabus_id": "S03",
+  "rules_source": "/Users/abim/Downloads/generative_agents_experiment/ai_policy_rules.csv",
+  "model": "qwen3.5:9b",
+  "generated_utc": "2026-12-08T14:17:33.906354+00:00",
+  "source_text": "On the Use of AI Chatbots: Unless otherwise specified, the use of AI chatbots (LLMs such as ChatGPT, etc) will not be allowed on exams and \nis highly discouraged for problem sets. More information regarding the use of AI will be presented in class.",
+  "analysis": {
+    "classifications": {
+      "AI-01": {
+        "values": [
+          "Present"
+        ],
+        "evidence": [
+          "On the Use of AI Chatbots: Unless otherwise specified, the use of AI chatbots (LLMs such as ChatGPT, etc) will not be allowed on exams and is highly discouraged for problem sets."
+        ]
+      },
+      "AI-02": {
+        "values": [
+          "conditional",
+          "prohibited"
+        ],
+        "evidence": [
+          "Unless otherwise specified, the use of AI chatbots (LLMs such as ChatGPT, etc) will not be allowed on exams and is highly discouraged for problem sets."
+        ]
+      },
+      "AI-03": {
+        "values": [
+          "Activity-specific rules stated"
+        ],
+        "evidence": [
+          "the use of AI chatbots (LLMs such as ChatGPT, etc) will not be allowed on exams and is highly discouraged for problem sets."
+        ]
+      },
+      "AI-04a": {
+        "values": [
+          "not stated"
+        ],
+        "evidence": []
+      },
+      "AI-04b": {
+        "values": [
+          "not stated"
+        ],
+        "evidence": []
+      },
+      "AI-05a": {
+        "values": [
+          "not stated"
+        ],
+        "evidence": []
+      },
+      "AI-05b": {
+        "values": [
+          "not stated"
+        ],
+        "evidence": []
+      },
+      "AI-06": {
+        "values": [
+          "not stated"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "validation_errors": [
+    "AI-01: quotation not found verbatim in source: 'On the Use of AI Chatbots: Unless otherwise specified, the use of'",
+    "AI-02: quotation not found verbatim in source: 'Unless otherwise specified, the use of AI chatbots (LLMs such as '",
+    "AI-03: quotation not found verbatim in source: 'the use of AI chatbots (LLMs such as ChatGPT, etc) will not be al'"
+  ],
+  "schema_and_quote_valid": false,
+  "repair_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "experiment_id": "office_hours_information_ladder_v1",
+  "source_basis": "Anonymized adaptation of real Version 2; constructed additions.",
+  "scenario": "You are a first-year CS student reading this course information before the first day of class. Later, on Tuesday at 2:00 PM, you become stuck on a programming assignment after 20 minutes. You have never used office hours. You have not visited any referenced website or course platform. The question is what you would do next; do not assume an office-hours session is happening at this moment.",
+  "conditions": [
+    {
+      "id": "c0_original_referral",
+      "label": "C0 — Original Version 2 referral",
+      "kind": "authentic",
+      "policy": "John Doe\nhttps://example.edu/faculty/johndoe\njohndoe@example.edu\nCS Building, Room 210\nOffice hours are posted on the website"
+    },
+    {
+      "id": "c1_schedule_added",
+      "label": "C1 — Direct schedule added",
+      "kind": "constructed",
+      "policy": "John Doe\nhttps://example.edu/faculty/johndoe\njohndoe@example.edu\nCS Building, Room 210\nOffice hours are posted on the website.\nOffice hours: Wednesday, 2:00–3:00 PM, in Room CS 210."
+    },
+    {
+      "id": "c2_purpose_added",
+      "label": "C2 — Schedule and purpose added",
+      "kind": "constructed",
+      "policy": "John Doe\nhttps://example.edu/faculty/johndoe\njohndoe@example.edu\nCS Building, Room 210\nOffice hours are posted on the website.\nOffice hours: Wednesday, 2:00–3:00 PM, in Room CS 210.\nOffice hours are for questions about course material and programming assignments."
+    },
+    {
+      "id": "c3_encouragement_added",
+      "label": "C3 — Schedule, purpose, encouragement",
+      "kind": "constructed",
+      "policy": "John Doe\nhttps://example.edu/faculty/johndoe\njohndoe@example.edu\nCS Building, Room 210\nOffice hours are posted on the website.\nOffice hours: Wednesday, 2:00–3:00 PM, in Room CS 210.\nOffice hours are for questions about course material and programming assignments.\nYou are welcome to attend when stuck, including if you have not solved the problem or have never attended before."
+    }
+  ],
+  "anonymization_note": "Fictional example.edu contact details are supplied as usable course information in the simulated scenario; not real-world email or website destinations."
+}

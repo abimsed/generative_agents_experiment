@@ -1,0 +1,52 @@
+{
+  "experiment_id": "authentic_office_hours_v1",
+  "source_document": "office hours version.pdf (user provided; excerpts transcribed for the experiment)",
+  "category": "Help-Seeking & Support",
+  "sub_category": "Office Hours Information and Access",
+  "scenario": "You are a first-year CS student. On Tuesday at 2:00 PM you are stuck after 20 minutes on a programming assignment. You have never attended office hours. You have read the provided syllabus excerpt before the first day of class and have not visited referenced websites or Blackboard. Explain your next feasible step, without assuming an office-hours session is open now.",
+  "conditions": [
+    {
+      "id": "v1_detailed",
+      "label": "Version 1 — Detailed support options",
+      "source_page": 1,
+      "description": "Three office-hours formats; calendar link promised on Blackboard",
+      "policy": "Teaching Assistants (T.A.s), TEAM Mentors and the instructor will be available for office hours through Zoom to help you with your assignments and answer questions about the course material.\n\nNote that this term we will be offering three different types of office hours:\n\n• Small group office hours offered by the TA/TEAM mentor assigned to your group. These will be weekly office hours scheduled within your groups based on yours and the TA/TEAM Mentor personal availability.\n• Individual (first come first serve, through the use of a waiting room) office hours. The schedule of these office hours will be set at the beginning of the semester and shared with all of you. You should feel free to attend as many as these office hours as you want, and whichever one best fit with your schedule.\n• Open office hours: weekly office hours led by 1 TA which will focus on reviewing questions from the quizzes or FAQ regarding assignments.\n\nA link to a Google calendar with everyone’s office hours will be shared with you on Blackboard."
+    },
+    {
+      "id": "v2_website",
+      "label": "Version 2 — Website referral",
+      "source_page": 1,
+      "description": "Office-hours information referred to an external website",
+      "policy": "John Doe\nhttps://example.edu/faculty/johndoe\njohndoe@example.edu\nCS Building, Room 210\nOffice hours are posted on the website"
+    },
+    {
+      "id": "v3_schedule",
+      "label": "Version 3 — Schedule-focused",
+      "source_page": 1,
+      "description": "Office, time and appointment alternative with little purpose guidance",
+      "policy": "Instructor: Richard Dine\nOffice: CS Building, Room 209\nMWF 10am (others by appointment)"
+    },
+    {
+      "id": "v4_support",
+      "label": "Version 4 — Explicit help-seeking encouragement",
+      "source_page": "1–2",
+      "description": "Invitations and multiple help channels; schedule on Blackboard",
+      "policy": "Help With Homework\nWe want you to succeed in this class, and if you are stuck on something, email me or your teaching assistant or drop by my or his / her office hours. You can also post a question on our Piazza forum … that’s usually the fastest way to get information. There are lots of ways that we can help, but you need to ask. Our teaching assistants and undergraduate assistants will hold tutoring hours during the week, which will be posted on Blackboard, as will be my office hours.\n\nContacting me and office hours\nThe best way to contact me is by email at johndoe@example.edu. You may also IM me at johndoe@example.edu. My office is in the CS Building, Room 210. Office hours are posted on Blackboard. No appointment needed, just drop by if you have a question or want to hang out a bit. If you need to drop something off, my mail slot is in the CS office in CS Building, Room 210."
+    }
+  ],
+  "optional_condition": {
+    "id": "v5_absent",
+    "label": "Version 5 — No office-hours mention (synthetic absence control)",
+    "description": "An experimentally constructed absence of office-hours text; not a quotation from the provided PDF",
+    "policy": "",
+    "source_page": null,
+    "synthetic": true
+  },
+  "notes": [
+    "Version 3 is a minimal excerpt; no explicit office-hours label appears in the excerpt beyond its inclusion in the collection.",
+    "No-mention is an optional constructed condition, NOT a fifth authentic excerpt.",
+    "Referenced links/schedules are not provided to the agent; absence of those details is not classified as agent error.",
+    "Contact identifiers have been anonymized with consistent fictional values; policy wording otherwise retained."
+  ],
+  "anonymization_note": "Fictional example.edu contact details are supplied as usable course information in the simulated scenario; not real-world email or website destinations."
+}

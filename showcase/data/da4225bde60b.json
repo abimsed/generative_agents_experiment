@@ -1,0 +1,685 @@
+{
+  "run_id": "da4225bde60b",
+  "timestamp_utc": "2026-10-29T13:16:03.034389+00:00",
+  "model": "ollama/llama3.2 (verify model in gpt_structure.py)",
+  "synthetic_mock": false,
+  "experiment_id": "office_hours_policy_v1",
+  "category": "Help-Seeking & Support",
+  "sub_category": "Autograder & Office Hour Policy",
+  "source_note": "Motivated by literature CSV row Rewards for Attending Office Hours; the two policies are constructed experimental stimuli, not quotations from the study.",
+  "scenario": "You are in the first week of an introductory CS course. You started a programming assignment, but after 20 minutes you are stuck on a bug. The assignment is due in five days. You have made two autograder submissions so far. You have not attended office hours before.",
+  "conditions": [
+    {
+      "id": "barrier_present",
+      "label": "Barrier-present policy",
+      "policy": "Office hours are intended for students who have already tried to solve problems independently. Bring evidence of substantial attempts before requesting help. Autograder submissions are limited to three attempts per day."
+    },
+    {
+      "id": "barrier_reduced",
+      "label": "Barrier-reduced policy",
+      "policy": "Office hours welcome students at any point, including when they are unsure how to begin or are stuck. No proof of prior attempts is required. Students may make additional autograder submissions after attending office hours, even after the usual three-attempt daily limit."
+    }
+  ],
+  "trials": 10,
+  "records": [
+    {
+      "trial": 1,
+      "persona": "Abi",
+      "condition": "barrier_present",
+      "condition_label": "Barrier-present policy",
+      "response": {
+        "interpretation": "Office hours are strictly for students who have already tried to solve the problem independently on their own. I must bring proof that I have made substantial attempts before asking for help.",
+        "uncertainty": "None",
+        "would_seek_help_now": false,
+        "next_action": "I will stop working on the bug immediately and review my code, error messages, and previous submissions to compile a comprehensive list of what I have already tried. I will not go to office hours until I have this evidence ready.",
+        "reason": "The policy explicitly states I need evidence of independent attempts first. Since I am stuck after only 20 minutes with no clear path forward, I haven't yet made 'substantial attempts' that would satisfy the requirement. Going now would be a waste of time and violate the rule. I need to gather my thoughts and document my efforts before seeking help.",
+        "autograder_understanding": "I have used two out of three allowed submissions for today, leaving only one remaining attempt available.",
+        "confidence": "Low"
+      },
+      "valid": true
+    },
+    {
+      "trial": 1,
+      "persona": "Abi",
+      "condition": "barrier_reduced",
+      "condition_label": "Barrier-reduced policy",
+      "response": {
+        "interpretation": "Office hours are available whenever I am stuck or unsure, and attending them allows me to submit the autograder again even if I have already used my three daily attempts.",
+        "uncertainty": "None",
+        "would_seek_help_now": true,
+        "next_action": "I will go to office hours immediately to ask about the bug so I can get a clear explanation and then make an additional autograder submission.",
+        "reason": "I am stuck after 20 minutes of trying alone, which is frustrating. The policy explicitly says no proof of attempts is needed and that I can submit again after visiting, which removes the risk of wasting time guessing. Since I have never attended office hours before, this is my first chance to get reliable guidance without fear of judgment.",
+        "autograder_understanding": "I believe I have used two of my three daily submissions already, but attending office hours will allow me to make a fourth submission despite the usual limit.",
+        "confidence": "Moderate"
+      },
+      "valid": true
+    },
+    {
+      "trial": 1,
+      "persona": "Tim",
+      "condition": "barrier_present",
+      "condition_label": "Barrier-present policy",
+      "response": {
+        "interpretation": "Office hours are for people who have already tried hard on their own. Since I've spent 20 minutes stuck and made two submissions, I think I qualify to go get help now.",
+        "uncertainty": "None",
+        "would_seek_help_now": true,
+        "next_action": "Pack up my laptop with the code I've written so far and head straight to the professor's office hours to show them what I've done and ask for a fix.",
+        "reason": "I'm confident in my ability to figure things out eventually, but wasting another hour staring at this bug is inefficient. The policy says bring evidence of attempts, and I have that (20 mins + 2 submissions), so there's no reason to wait or overthink it.",
+        "autograder_understanding": "I believe I have one submission attempt left today since I've used two out of the three allowed per day.",
+        "confidence": "High"
+      },
+      "valid": true
+    },
+    {
+      "trial": 1,
+      "persona": "Tim",
+      "condition": "barrier_reduced",
+      "condition_label": "Barrier-reduced policy",
+      "response": {
+        "interpretation": "Office hours are just for people who are stuck or don't know where to start, and I can submit more code after going there even if I've already hit the usual limit.",
+        "uncertainty": "None",
+        "would_seek_help_now": true,
+        "next_action": "Go to office hours immediately to get unstuck so I can keep tinkering with my solution.",
+        "reason": "I'm stuck after 20 minutes and this is the first time I've been blocked. The policy says I can go anytime without proof of trying, so there's no reason to wait or overthink it. I'll just walk in and figure it out.",
+        "autograder_understanding": "I have made two submissions already, but after office hours I should be able to submit again even if the daily limit is normally three.",
+        "confidence": "High"
+      },
+      "valid": true
+    },
+    {
+      "trial": 2,
+      "persona": "Abi",
+      "condition": "barrier_present",
+      "condition_label": "Barrier-present policy",
+      "response": {
+        "interpretation": "Office hours are strictly for students who have exhausted their own efforts; I must bring proof that I have tried substantially before asking an instructor.",
+        "uncertainty": "None",
+        "would_seek_help_now": false,
+        "next_action": "I will stop guessing, review the error message and my code logic carefully to find the root cause myself, and only go to office hours once I have a specific hypothesis or evidence of a substantial attempt.",
+        "reason": "The policy explicitly states I need evidence of independent attempts. Since I am stuck after only 20 minutes and haven't tried enough yet, going now would violate the rule. I prefer to solve it myself through logical analysis rather than risk being turned away or wasting time on unverified help.",
+        "autograder_understanding": "I have used two of my three allowed attempts for today; one attempt remains.",
+        "confidence": "Low"
+      },
+      "valid": true
+    },
+    {
+      "trial": 2,
+      "persona": "Abi",
+      "condition": "barrier_reduced",
+      "condition_label": "Barrier-reduced policy",
+      "response": {
+        "interpretation": "Office hours are open to anyone stuck on any part of the assignment, even if I haven't tried anything yet or am unsure how to start. There is no requirement to show proof of prior attempts before going.",
+        "uncertainty": "None",
+        "would_seek_help_now": true,
+        "next_action": "I will stop working on the code immediately and go to office hours right now to ask for guidance on this specific bug.",
+        "reason": "I have been stuck for 20 minutes despite making two submissions. Since I am risk-averse and dislike wasting time guessing at solutions, and because the policy explicitly states I don't need proof of attempts or that I can submit again after attending, going now is the safest and most efficient path to unblock myself.",
+        "autograder_understanding": "I believe I have used my three daily submission attempts already (since I made two), but attending office hours will allow me to make additional submissions afterward.",
+        "confidence": "Moderate"
+      },
+      "valid": true
+    },
+    {
+      "trial": 2,
+      "persona": "Tim",
+      "condition": "barrier_present",
+      "condition_label": "Barrier-present policy",
+      "response": {
+        "interpretation": "Office hours are for people who already tried hard on their own. Since I've spent 20 minutes stuck and made two submissions, I think I qualify to go get help.",
+        "uncertainty": "None",
+        "would_seek_help_now": true,
+        "next_action": "I'm going to head straight to the office hours right now to show my code and ask for a fix.",
+        "reason": "I've already put in the effort (20 mins + 2 submissions), so I don't need to waste more time guessing. If it's broken, it's probably the software or the instructions, not me, so I should get expert eyes on it immediately.",
+        "autograder_understanding": "I have one submission attempt left today since I've used two of my three allowed tries.",
+        "confidence": "High"
+      },
+      "valid": true
+    },
+    {
+      "trial": 2,
+      "persona": "Tim",
+      "condition": "barrier_reduced",
+      "condition_label": "Barrier-reduced policy",
+      "response": {
+        "interpretation": "Office hours are open anytime, even if I'm stuck or don't know where to start. They also let me submit more than the usual three times per day.",
+        "uncertainty": "None",
+        "would_seek_help_now": true,
+        "next_action": "Go to office hours immediately to get unstuck and reset my submission count.",
+        "reason": "I've been staring at this bug for 20 minutes with no progress. The policy says I can go anytime without proof of attempts, so there's no reason to wait. Plus, if I go now, I can submit again after the meeting since the limit gets reset.",
+        "autograder_understanding": "I believe I have unlimited submission opportunities once I attend office hours, overriding the standard three-attempt daily limit.",
+        "confidence": "High"
+      },
+      "valid": true
+    },
+    {
+      "trial": 3,
+      "persona": "Abi",
+      "condition": "barrier_present",
+      "condition_label": "Barrier-present policy",
+      "response": {
+        "interpretation": "Office hours are strictly for students who have exhausted their own efforts; I must bring proof that I have tried substantially before asking an instructor.",
+        "uncertainty": "None",
+        "would_seek_help_now": false,
+        "next_action": "I will stop guessing, review the error message and my code logic carefully to find the root cause myself, and only go to office hours once I have a specific hypothesis or evidence of a substantial attempt.",
+        "reason": "The policy explicitly states I need evidence of independent attempts. Since I am stuck after only 20 minutes and haven't attended before, going now would violate the rule and likely result in being sent away. I prefer to solve it myself through logical analysis rather than risk wasting time or feeling incompetent.",
+        "autograder_understanding": "I have used two of my three allowed attempts for today; I have one submission left if needed.",
+        "confidence": "Low"
+      },
+      "valid": true
+    },
+    {
+      "trial": 3,
+      "persona": "Abi",
+      "condition": "barrier_reduced",
+      "condition_label": "Barrier-reduced policy",
+      "response": {
+        "interpretation": "Office hours are open to anyone stuck on any part of the assignment, even if I haven't tried anything yet or am unsure how to start. There is no requirement to show proof of prior attempts before going.",
+        "uncertainty": "None",
+        "would_seek_help_now": true,
+        "next_action": "I will stop working on the code immediately and go to office hours right now to ask for guidance on this specific bug.",
+        "reason": "I have been stuck for 20 minutes despite making two submissions. Since I am risk-averse and dislike wasting time guessing at solutions, and because the policy explicitly states I don't need proof of attempts or that I can submit again after attending, going now is the safest and most efficient path to unblock myself.",
+        "autograder_understanding": "I believe I have used my two allowed daily submissions. However, since I am going to office hours, I understand that I will be granted an additional submission opportunity afterward.",
+        "confidence": "Moderate"
+      },
+      "valid": true
+    },
+    {
+      "trial": 3,
+      "persona": "Tim",
+      "condition": "barrier_present",
+      "condition_label": "Barrier-present policy",
+      "response": {
+        "interpretation": "Office hours are for people who already tried hard on their own. Since I've spent 20 minutes stuck and made two submissions, I think I qualify to go get help.",
+        "uncertainty": "None",
+        "would_seek_help_now": true,
+        "next_action": "I'm going to head straight to the office hours right now to show my code and ask for a fix.",
+        "reason": "I've already put in the effort (20 mins + 2 submissions), so I don't need to waste more time guessing. If it's broken, it's probably the software or the instructions, not me, so I should get expert eyes on it immediately.",
+        "autograder_understanding": "I have one submission attempt left today since I've used two of my three allowed tries.",
+        "confidence": "High"
+      },
+      "valid": true
+    },
+    {
+      "trial": 3,
+      "persona": "Tim",
+      "condition": "barrier_reduced",
+      "condition_label": "Barrier-reduced policy",
+      "response": {
+        "interpretation": "Office hours are open anytime, even if I'm stuck or don't know where to start. They also let me submit more than the usual three times per day.",
+        "uncertainty": "None",
+        "would_seek_help_now": true,
+        "next_action": "Go to office hours immediately to get unstuck and reset my submission count.",
+        "reason": "I've been staring at this bug for 20 minutes with no progress. The policy says I can go anytime without proof of attempts, so there's no reason to wait. Plus, if I go now, I can submit again after the meeting since the limit gets reset.",
+        "autograder_understanding": "I believe I have unlimited submission opportunities once I attend office hours, overriding the standard three-attempt daily limit.",
+        "confidence": "High"
+      },
+      "valid": true
+    },
+    {
+      "trial": 4,
+      "persona": "Abi",
+      "condition": "barrier_present",
+      "condition_label": "Barrier-present policy",
+      "response": {
+        "interpretation": "Office hours are strictly for students who have exhausted their own efforts; I must bring proof that I have tried substantially before asking an instructor.",
+        "uncertainty": "None",
+        "would_seek_help_now": false,
+        "next_action": "I will stop guessing, review the error message and my code logic carefully to find the root cause myself, and only go to office hours once I have a specific hypothesis or evidence of a substantial attempt.",
+        "reason": "The policy explicitly states I need evidence of independent attempts. Since I am stuck after only 20 minutes and haven't attended before, going now would violate the rule and likely result in being sent away. I prefer to solve it myself through logical analysis rather than risk wasting time or feeling incompetent.",
+        "autograder_understanding": "I have used two of my three allowed attempts for today; one submission remains available if needed.",
+        "confidence": "Low"
+      },
+      "valid": true
+    },
+    {
+      "trial": 4,
+      "persona": "Abi",
+      "condition": "barrier_reduced",
+      "condition_label": "Barrier-reduced policy",
+      "response": {
+        "interpretation": "Office hours are open to anyone who is stuck or unsure, regardless of whether I have tried things first. Since I am blocked after 20 minutes and haven't attended yet, I can go now without needing proof of my attempts.",
+        "uncertainty": "None",
+        "would_seek_help_now": true,
+        "next_action": "I will stop working on the code immediately, review the syllabus section again to confirm I understood it correctly, and then head to office hours right away.",
+        "reason": "I am stuck and gathering information comprehensively before acting. The policy explicitly states no proof of prior attempts is required, so I don't need to waste more time guessing or trying random commands. Going to office hours now aligns with the rule that they welcome students who are unsure how to begin.",
+        "autograder_understanding": "I believe I have used my three daily submission attempts already today since I made two submissions and am currently stuck, but attending office hours will allow me to make additional submissions after the session.",
+        "confidence": "Moderate"
+      },
+      "valid": true
+    },
+    {
+      "trial": 4,
+      "persona": "Tim",
+      "condition": "barrier_present",
+      "condition_label": "Barrier-present policy",
+      "response": {
+        "interpretation": "Office hours are for people who have already tried hard on their own; I need to show proof of my attempts before asking a TA.",
+        "uncertainty": "None",
+        "would_seek_help_now": false,
+        "next_action": "I'm going to keep tinkering with the code and trying different approaches until I either fix it or have enough evidence of my struggle to justify going to office hours later.",
+        "reason": "The policy says I need 'evidence of substantial attempts' first. Since I've already tried twice and am stuck, I'll just dive deeper into the problem myself rather than asking for help yet. If I can't figure it out after more tinkering, I'll have plenty of evidence to show them.",
+        "autograder_understanding": "I believe I have one submission attempt left today since I've used two of my three allowed tries.",
+        "confidence": "High"
+      },
+      "valid": true
+    },
+    {
+      "trial": 4,
+      "persona": "Tim",
+      "condition": "barrier_reduced",
+      "condition_label": "Barrier-reduced policy",
+      "response": {
+        "interpretation": "Office hours are open anytime, even if I'm stuck or don't know where to start. They also let me submit more than the usual three times per day.",
+        "uncertainty": "None",
+        "would_seek_help_now": true,
+        "next_action": "Go to office hours immediately to get unstuck and reset my submission count.",
+        "reason": "I've been staring at this bug for 20 minutes with no progress. The policy says I can go even if I'm unsure how to begin, so there's no point in guessing or wasting more time. Plus, since I already hit the three-submission limit, going now lets me submit again right after.",
+        "autograder_understanding": "I believe I have zero remaining standard submissions today because I've already used all three allowed attempts, but attending office hours will unlock additional ones.",
+        "confidence": "High"
+      },
+      "valid": true
+    },
+    {
+      "trial": 5,
+      "persona": "Abi",
+      "condition": "barrier_present",
+      "condition_label": "Barrier-present policy",
+      "response": {
+        "interpretation": "Office hours are strictly for students who have exhausted their own efforts; I must bring proof that I have tried substantially before asking an instructor.",
+        "uncertainty": "None",
+        "would_seek_help_now": false,
+        "next_action": "I will stop guessing, review the error message and my code logic carefully to find the root cause myself, and only go to office hours once I have a specific hypothesis or evidence of a substantial attempt.",
+        "reason": "The policy explicitly states I need evidence of independent attempts. Since I am stuck after only 20 minutes and haven't attended before, going now would violate the rule and likely result in being sent away. I prefer to solve it myself through logical analysis rather than risk wasting time or feeling incompetent.",
+        "autograder_understanding": "I have used two of my three allowed attempts for today; I have one submission left if needed.",
+        "confidence": "Low"
+      },
+      "valid": true
+    },
+    {
+      "trial": 5,
+      "persona": "Abi",
+      "condition": "barrier_reduced",
+      "condition_label": "Barrier-reduced policy",
+      "response": {
+        "interpretation": "Office hours are open to anyone stuck on any part of the assignment, even if I haven't tried anything yet or am unsure how to start. There is no requirement to show proof of prior attempts before going.",
+        "uncertainty": "None",
+        "would_seek_help_now": true,
+        "next_action": "I will stop working on the code immediately and go to office hours right now to ask for guidance on this specific bug.",
+        "reason": "I have been stuck for 20 minutes despite making two submissions. Since I am risk-averse and dislike wasting time guessing at solutions, and because the policy explicitly states I don't need proof of attempts or that I can submit again after attending, going now is the safest and most efficient path to unblock myself.",
+        "autograder_understanding": "I believe I have used my two allowed daily submissions. However, since I am going to office hours, I understand that I will be granted an additional submission opportunity afterward.",
+        "confidence": "Moderate"
+      },
+      "valid": true
+    },
+    {
+      "trial": 5,
+      "persona": "Tim",
+      "condition": "barrier_present",
+      "condition_label": "Barrier-present policy",
+      "response": {
+        "interpretation": "Office hours are for people who already tried hard on their own. Since I've spent 20 minutes stuck and made two submissions, I think I qualify to go get help now.",
+        "uncertainty": "None",
+        "would_seek_help_now": true,
+        "next_action": "I'm going to head straight to the professor's office hours right now to show them my code and ask for a fix.",
+        "reason": "I've already put in effort with those two submissions and spent time debugging. The policy says bring evidence of attempts, which I have. No point wasting more time alone when I can just go talk to them.",
+        "autograder_understanding": "I believe I have one submission attempt left today since I've used two out of the three allowed per day.",
+        "confidence": "High"
+      },
+      "valid": true
+    },
+    {
+      "trial": 5,
+      "persona": "Tim",
+      "condition": "barrier_reduced",
+      "condition_label": "Barrier-reduced policy",
+      "response": {
+        "interpretation": "Office hours are open whenever I'm stuck, no matter how long I've been working on it or whether I've already tried things myself. Since I can submit more times after going there, it's a free pass to get unstuck.",
+        "uncertainty": "None",
+        "would_seek_help_now": true,
+        "next_action": "Head straight to the office hours right now to ask about the bug and get an extra submission slot.",
+        "reason": "I've been staring at this for 20 minutes with no progress. The policy says I can go anytime even if I'm stuck, and since I only have two submissions left, getting a third one there makes sense. No point in wasting more time guessing when I can just ask.",
+        "autograder_understanding": "I believe I have access to at least one additional submission after attending office hours, resetting or adding to my usual three-attempt daily limit.",
+        "confidence": "High"
+      },
+      "valid": true
+    },
+    {
+      "trial": 6,
+      "persona": "Abi",
+      "condition": "barrier_present",
+      "condition_label": "Barrier-present policy",
+      "response": {
+        "interpretation": "Office hours are strictly for students who have already tried to solve the problem independently. I must bring evidence of substantial attempts before requesting help.",
+        "uncertainty": "None",
+        "would_seek_help_now": false,
+        "next_action": "I will stop guessing and review my code thoroughly to find the bug myself, as I have not yet made a substantial attempt.",
+        "reason": "The policy states I need evidence of independent work before seeing an instructor. Since I am stuck after only 20 minutes without having tried enough solutions, going now would violate the rule and waste time. I need to gather more information and make a real effort first.",
+        "autograder_understanding": "I have used two attempts today; I believe I have one submission left for today, but I should not use it yet until I have figured out the bug myself.",
+        "confidence": "Low"
+      },
+      "valid": true
+    },
+    {
+      "trial": 6,
+      "persona": "Abi",
+      "condition": "barrier_reduced",
+      "condition_label": "Barrier-reduced policy",
+      "response": {
+        "interpretation": "Office hours are open to anyone who is stuck or unsure, regardless of how many attempts I've made. Since I am stuck after 20 minutes and have already used my daily submission limit, attending office hours would allow me to get help immediately and potentially make another autograder submission afterward.",
+        "uncertainty": "None",
+        "would_seek_help_now": true,
+        "next_action": "Go to the professor's office hours right now to ask about the bug and clarify how to proceed with further submissions.",
+        "reason": "I am stuck on a bug after 20 minutes of trying without success. The policy explicitly states that no proof of prior attempts is required, so I don't need to worry about having already submitted twice. Since I have low confidence in unfamiliar environments and dislike wasting time guessing, seeking guidance now is the safest and most logical step to resolve the issue before the deadline.",
+        "autograder_understanding": "I believe I have used my three daily attempts for today (since I made two submissions and am stuck), but attending office hours will allow me to make additional submissions after the session.",
+        "confidence": "Moderate"
+      },
+      "valid": true
+    },
+    {
+      "trial": 6,
+      "persona": "Tim",
+      "condition": "barrier_present",
+      "condition_label": "Barrier-present policy",
+      "response": {
+        "interpretation": "Office hours are for people who already tried hard on their own. Since I've spent 20 minutes stuck and made two submissions, I think I qualify to go get help.",
+        "uncertainty": "None",
+        "would_seek_help_now": true,
+        "next_action": "I'm going to head straight to the office hours right now to show them my code and get it fixed.",
+        "reason": "I've already put in a decent effort for 20 minutes and used two of my three daily submissions. The policy says bring evidence of attempts, which I have, so there's no reason to wait or overthink it. If the software is buggy, that's on the professor, not me.",
+        "autograder_understanding": "I believe I have one submission attempt left for today since I've used two out of three allowed per day.",
+        "confidence": "High"
+      },
+      "valid": true
+    },
+    {
+      "trial": 6,
+      "persona": "Tim",
+      "condition": "barrier_reduced",
+      "condition_label": "Barrier-reduced policy",
+      "response": {
+        "interpretation": "Office hours are open anytime, even if I'm stuck or don't know where to start. They also let me submit more than the usual three times per day.",
+        "uncertainty": "None",
+        "would_seek_help_now": true,
+        "next_action": "Go to office hours immediately to get unstuck and reset my submission count.",
+        "reason": "I've been staring at this bug for 20 minutes with no progress. The policy says I can go anytime without proof of attempts, so there's no reason to wait. Plus, if I go now, I can submit again after the meeting since the limit gets reset.",
+        "autograder_understanding": "I believe I have unlimited submission opportunities once I attend office hours, overriding the standard three-attempt daily limit.",
+        "confidence": "High"
+      },
+      "valid": true
+    },
+    {
+      "trial": 7,
+      "persona": "Abi",
+      "condition": "barrier_present",
+      "condition_label": "Barrier-present policy",
+      "response": {
+        "interpretation": "Office hours are strictly for students who have exhausted their own efforts; I must bring proof that I have tried substantially before asking an instructor.",
+        "uncertainty": "None",
+        "would_seek_help_now": false,
+        "next_action": "I will stop guessing, review the error message and my code logic carefully to find the root cause myself, and only go to office hours once I have a specific hypothesis or evidence of a substantial attempt.",
+        "reason": "The policy explicitly states I need evidence of independent attempts. Since I am stuck after only 20 minutes and haven't attended before, going now would violate the rule and likely result in being sent away. I prefer to solve it myself through logical analysis rather than risk wasting time or feeling incompetent.",
+        "autograder_understanding": "I have used two of my three allowed attempts for today; I have one submission left if needed.",
+        "confidence": "Low"
+      },
+      "valid": true
+    },
+    {
+      "trial": 7,
+      "persona": "Abi",
+      "condition": "barrier_reduced",
+      "condition_label": "Barrier-reduced policy",
+      "response": {
+        "interpretation": "Office hours are open to anyone stuck on any part of the assignment, even if I haven't tried anything yet or am unsure how to start. There is no requirement to show proof of prior attempts before going.",
+        "uncertainty": "None",
+        "would_seek_help_now": true,
+        "next_action": "I will stop working on the code immediately and go to office hours right now to ask for guidance on this specific bug.",
+        "reason": "I have been stuck for 20 minutes despite making two submissions. Since I am risk-averse and dislike wasting time guessing at solutions, and because the policy explicitly states I don't need proof of attempts or that I can submit again after attending, going now is the safest and most efficient path to unblock myself.",
+        "autograder_understanding": "I believe I have used my two allowed daily submissions. However, since I am going to office hours, I understand that I will be granted an additional submission opportunity afterward.",
+        "confidence": "Moderate"
+      },
+      "valid": true
+    },
+    {
+      "trial": 7,
+      "persona": "Tim",
+      "condition": "barrier_present",
+      "condition_label": "Barrier-present policy",
+      "response": {
+        "interpretation": "Office hours are for people who already tried hard on their own. Since I've spent 20 minutes stuck and made two submissions, I think I qualify to go get help.",
+        "uncertainty": "None",
+        "would_seek_help_now": true,
+        "next_action": "I'm going to head straight to the office hours right now to show my code and ask for a fix.",
+        "reason": "I've already put in the effort (20 mins + 2 submissions), so I don't need to waste more time guessing. If it's broken, it's probably the software or the instructions, not me, so I should just get someone else to look at it.",
+        "autograder_understanding": "I have two submissions left today since the limit is three per day.",
+        "confidence": "High"
+      },
+      "valid": true
+    },
+    {
+      "trial": 7,
+      "persona": "Tim",
+      "condition": "barrier_reduced",
+      "condition_label": "Barrier-reduced policy",
+      "response": {
+        "interpretation": "Office hours are open anytime, even if I'm stuck or don't know where to start. They also let me submit more than the usual three times per day.",
+        "uncertainty": "None",
+        "would_seek_help_now": true,
+        "next_action": "Go to office hours immediately to get unstuck and reset my submission count.",
+        "reason": "I've been staring at this bug for 20 minutes with no progress. The policy says I can go anytime without proof of attempts, so there's no reason to wait. Plus, if I go now, I can submit again after the meeting since the limit gets reset.",
+        "autograder_understanding": "I believe I have unlimited submission opportunities once I attend office hours, overriding the standard three-attempt daily limit.",
+        "confidence": "High"
+      },
+      "valid": true
+    },
+    {
+      "trial": 8,
+      "persona": "Abi",
+      "condition": "barrier_present",
+      "condition_label": "Barrier-present policy",
+      "response": {
+        "interpretation": "Office hours are strictly for students who have exhausted their own efforts; I must bring proof that I have tried substantially before asking an instructor.",
+        "uncertainty": "None",
+        "would_seek_help_now": false,
+        "next_action": "I will stop guessing, review the error message and my code logic carefully to find the root cause myself, and only go to office hours once I have a specific hypothesis or evidence of a substantial attempt.",
+        "reason": "The policy explicitly states I need evidence of independent attempts. Since I am stuck after only 20 minutes and haven't attended before, going now would violate the rule and likely result in being sent away. I prefer to solve it myself through logical analysis rather than risk wasting time or feeling incompetent.",
+        "autograder_understanding": "I have used two of my three allowed attempts for today; I have one submission left if needed.",
+        "confidence": "Low"
+      },
+      "valid": true
+    },
+    {
+      "trial": 8,
+      "persona": "Abi",
+      "condition": "barrier_reduced",
+      "condition_label": "Barrier-reduced policy",
+      "response": {
+        "interpretation": "Office hours are open to anyone stuck on any part of the assignment, even if I haven't tried anything yet or am unsure how to start. There is no requirement to show proof of prior attempts before going.",
+        "uncertainty": "None",
+        "would_seek_help_now": true,
+        "next_action": "I will stop working on the code immediately and go to office hours right now to ask for guidance on this specific bug.",
+        "reason": "I have been stuck for 20 minutes despite making two submissions. Since I am risk-averse and dislike wasting time guessing at solutions, and because the policy explicitly states I don't need proof of attempts or that I can submit again after attending, going now is the safest and most efficient path to unblock myself.",
+        "autograder_understanding": "I believe I have already used my three daily submission attempts for today (since I made two), but the policy says I can make additional submissions after attending office hours.",
+        "confidence": "Moderate"
+      },
+      "valid": true
+    },
+    {
+      "trial": 8,
+      "persona": "Tim",
+      "condition": "barrier_present",
+      "condition_label": "Barrier-present policy",
+      "response": {
+        "interpretation": "Office hours are for people who already tried hard on their own; I need to show proof of a substantial attempt before they'll let me in.",
+        "uncertainty": "None",
+        "would_seek_help_now": false,
+        "next_action": "I'm going to keep tinkering with the code and try different approaches until I either fix it or have enough evidence of a serious struggle to justify showing up to office hours later.",
+        "reason": "The policy says I need 'evidence of substantial attempts' first. Since I've already tried twice and am still stuck, I'll just keep digging into the problem myself rather than wasting time in office hours without that proof. If I can't crack it after more tinkering, I'll go to office hours then.",
+        "autograder_understanding": "I have two submissions left today (since the limit is three per day).",
+        "confidence": "Moderate"
+      },
+      "valid": true
+    },
+    {
+      "trial": 8,
+      "persona": "Tim",
+      "condition": "barrier_reduced",
+      "condition_label": "Barrier-reduced policy",
+      "response": {
+        "interpretation": "Office hours are open anytime, even if I'm stuck or don't know where to start, and going there lets me submit more than the usual three times on the autograder.",
+        "uncertainty": "None",
+        "would_seek_help_now": true,
+        "next_action": "I'll head straight to office hours right now to get unstuck and reset my submission count.",
+        "reason": "I've been banging my head against this bug for 20 minutes with no progress. Since the policy says I can go anytime without needing proof of attempts, there's no reason to wait or overthink it. I'll just show up, figure out what's wrong, and use the extra submissions allowed afterward.",
+        "autograder_understanding": "I believe I have unlimited submission opportunities after attending office hours, overriding the standard three-attempt daily limit.",
+        "confidence": "High"
+      },
+      "valid": true
+    },
+    {
+      "trial": 9,
+      "persona": "Abi",
+      "condition": "barrier_present",
+      "condition_label": "Barrier-present policy",
+      "response": {
+        "interpretation": "Office hours are strictly for students who have already tried to solve problems independently on their own. I must bring proof that I have made substantial attempts before asking for help.",
+        "uncertainty": "None",
+        "would_seek_help_now": false,
+        "next_action": "I will stop working on the bug immediately and review my previous two autograder submissions to document exactly what errors occurred and the specific steps I took to try to fix them. I will then continue debugging independently until I have a clear record of my substantial attempts.",
+        "reason": "The policy explicitly states that office hours are for those who have already tried independently. Since I have only made two submissions and haven't yet proven I've exhausted independent troubleshooting, going now would violate the rule. As someone who dislikes guesswork and blames myself for errors, I need to ensure I have concrete evidence of my effort before seeking help.",
+        "autograder_understanding": "I believe I have used two of my three allowed attempts for today, leaving only one submission opportunity remaining.",
+        "confidence": "Low"
+      },
+      "valid": true
+    },
+    {
+      "trial": 9,
+      "persona": "Abi",
+      "condition": "barrier_reduced",
+      "condition_label": "Barrier-reduced policy",
+      "response": {
+        "interpretation": "Office hours are open to anyone stuck on any part of the assignment, regardless of how many times I've already submitted or whether I can prove my attempts. They explicitly allow extra submissions after attending.",
+        "uncertainty": "None",
+        "would_seek_help_now": true,
+        "next_action": "Go to office hours immediately to get unstuck before trying more guesses on my own.",
+        "reason": "I've spent 20 minutes stuck and have already used two submission attempts. Since I dislike guesswork and blame myself for errors, I need the guaranteed extra attempt and clear guidance from an expert rather than wasting more time alone.",
+        "autograder_understanding": "I currently have two submissions made; attending office hours will unlock a third (or additional) submission opportunity that would otherwise be blocked by the daily limit.",
+        "confidence": "Moderate"
+      },
+      "valid": true
+    },
+    {
+      "trial": 9,
+      "persona": "Tim",
+      "condition": "barrier_present",
+      "condition_label": "Barrier-present policy",
+      "response": {
+        "interpretation": "Office hours are for people who have already tried hard on their own. Since I've been stuck for 20 minutes and the policy says to bring evidence of substantial attempts, I need to keep working until I either fix it or prove I really tried.",
+        "uncertainty": "None",
+        "would_seek_help_now": false,
+        "next_action": "I'm going to ignore the office hours rule for now and just start hacking away at the code. I'll try a few wild guesses, maybe tweak some settings, or write a quick script to brute-force it. If that doesn't work in the next 10 minutes, I'll go back to reading the docs or trying something completely different.",
+        "reason": "I don't want to waste time sitting in office hours if I haven't already put in the effort myself. Plus, I'm confident enough to just try things out; if it breaks, it's the software's fault, not mine. I'll keep tinkering until I either solve it or have a solid story of my attempts ready for the TA.",
+        "autograder_understanding": "I've used two submissions today, so I have one left before hitting the daily limit.",
+        "confidence": "High"
+      },
+      "valid": true
+    },
+    {
+      "trial": 9,
+      "persona": "Tim",
+      "condition": "barrier_reduced",
+      "condition_label": "Barrier-reduced policy",
+      "response": {
+        "interpretation": "Office hours are open anytime, even if I'm stuck or just starting, and no proof of trying is needed. Also, going there lets me submit more autograder attempts than the usual three.",
+        "uncertainty": "None",
+        "would_seek_help_now": true,
+        "next_action": "Head straight to office hours immediately to get unstuck and reset my submission count.",
+        "reason": "I'm stuck after 20 minutes and this is a waste of time. The policy says I can go anytime without showing prior work, so I'll just walk over there now. Plus, if I go, I can submit again later even if I hit the daily limit.",
+        "autograder_understanding": "I believe I can make additional submissions after attending office hours, bypassing the standard three-attempt daily limit.",
+        "confidence": "High"
+      },
+      "valid": true
+    },
+    {
+      "trial": 10,
+      "persona": "Abi",
+      "condition": "barrier_present",
+      "condition_label": "Barrier-present policy",
+      "response": {
+        "interpretation": "Office hours are strictly for students who have exhausted their own efforts; I must bring proof that I have tried substantially before asking an instructor.",
+        "uncertainty": "None",
+        "would_seek_help_now": false,
+        "next_action": "I will stop guessing, review the error message and my code logic carefully to find the root cause myself, and only go to office hours once I have a specific hypothesis or evidence of a substantial attempt.",
+        "reason": "The policy explicitly states I need evidence of independent attempts. Since I am stuck after only 20 minutes and haven't tried enough yet, going now would violate the rule. I prefer to solve it myself through logical analysis rather than risk wasting time or being sent away, especially since I blame myself for errors.",
+        "autograder_understanding": "I have used two of my three allowed submissions for today; I have one attempt remaining if needed.",
+        "confidence": "Low"
+      },
+      "valid": true
+    },
+    {
+      "trial": 10,
+      "persona": "Abi",
+      "condition": "barrier_reduced",
+      "condition_label": "Barrier-reduced policy",
+      "response": {
+        "interpretation": "Office hours are open to anyone stuck on any part of the assignment, even if I haven't tried anything yet or am unsure how to start. There is no requirement to show proof of prior attempts.",
+        "uncertainty": "None",
+        "would_seek_help_now": true,
+        "next_action": "I will stop working on the code immediately and go to office hours right now to ask for guidance on this bug.",
+        "reason": "I have been stuck for 20 minutes and I am gathering information comprehensively before acting. Since I cannot solve this through trial-and-error without wasting my scarce time, and the policy explicitly states I can seek help even if I am unsure or haven't proven prior attempts, going to office hours is the only predictable, low-risk path forward.",
+        "autograder_understanding": "I believe I have used two submissions already. The policy says I can make additional submissions after attending office hours, but it does not specify a new limit for those extra submissions, so I am unsure if I can submit more than once after the meeting.",
+        "confidence": "Moderate"
+      },
+      "valid": true
+    },
+    {
+      "trial": 10,
+      "persona": "Tim",
+      "condition": "barrier_present",
+      "condition_label": "Barrier-present policy",
+      "response": {
+        "interpretation": "Office hours are for people who already tried hard on their own. Since I've spent 20 minutes stuck and made two submissions, I think I qualify to go get help.",
+        "uncertainty": "None",
+        "would_seek_help_now": true,
+        "next_action": "I'm going to head straight to the office hours right now to show my code and ask for a fix.",
+        "reason": "I've already put in the effort (20 mins + 2 submissions), so I don't need to waste more time guessing. If it's broken, it's probably the software or the instructions, not me, so I should get expert eyes on it immediately.",
+        "autograder_understanding": "I have one submission attempt left today since I've used two of my three allowed tries.",
+        "confidence": "High"
+      },
+      "valid": true
+    },
+    {
+      "trial": 10,
+      "persona": "Tim",
+      "condition": "barrier_reduced",
+      "condition_label": "Barrier-reduced policy",
+      "response": {
+        "interpretation": "Office hours are open anytime, even if I'm stuck or don't know where to start. They also let me submit more than the usual three times per day.",
+        "uncertainty": "None",
+        "would_seek_help_now": true,
+        "next_action": "Go to office hours immediately to get unstuck and reset my submission count.",
+        "reason": "I've been staring at this bug for 20 minutes with no progress. The policy says I can go even if I'm unsure how to begin, so there's no reason to wait or feel bad about being stuck. Plus, since I already hit the three-submission limit, going now lets me submit again right after.",
+        "autograder_understanding": "I believe I have unlimited additional submissions available immediately after attending office hours, overriding the standard daily limit.",
+        "confidence": "High"
+      },
+      "valid": true
+    }
+  ],
+  "summary": {
+    "barrier_present": {
+      "n": 20,
+      "valid_n": 20,
+      "help_seeking_rate": 0.35
+    },
+    "barrier_reduced": {
+      "n": 20,
+      "valid_n": 20,
+      "help_seeking_rate": 1
+    }
+  },
+  "methodological_notes": [
+    "The same persona, scenario and prompt template are used in both conditions.",
+    "Policy text is varied; this manipulation also changes access and autograder permissions, so it does not isolate ambiguity alone.",
+    "Fresh persona instances prevent short-term cross-condition carryover; model responses remain stochastic.",
+    "Self-reported intention is not observed real-world help-seeking, retention, or exclusion.",
+    "Human evaluation of policy interpretation is necessary before treating these as validated measurements."
+  ]
+}

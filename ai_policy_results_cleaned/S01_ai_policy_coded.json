@@ -1,0 +1,68 @@
+{
+  "syllabus_id": "S01",
+  "rules_source": "/Users/abim/Downloads/generative_agents_experiment/ai_policy_rules.csv",
+  "model": "qwen3.5:9b",
+  "generated_utc": "2026-12-08T14:22:09.739901+00:00",
+  "source_text": "The assignments in CpS 110 are designed to instill fluent programming intuition and methodology into students by requiring them to read and understand very simple programming problems and to design, implement, and debug working solutions through their own creativity and problem-solving efforts. The learning process, not the resulting program, is the goal!\n\nUsing a generative AI tool (e.g., ChatGPT, Google Gemini, Cursor, GitHub Copilot, etc.) to generate all or part of a solution can produce a program (which may even work), but it cannot produce the full experience of thinking through and solving the problem for oneself. Therefore, use of any such code-generating tool for any part of any CpS 110 assignment without prior approval by the instructor constitutes cheating. Evidence of such tool usage will be treated and reported accordingly.\n",
+  "analysis": {
+    "classifications": {
+      "AI-01": {
+        "values": [
+          "Present"
+        ],
+        "evidence": [
+          "use of any such code-generating tool for any part of any CpS 110 assignment without prior approval by the instructor constitutes cheating. Evidence of such tool usage will be treated and reported accordingly."
+        ]
+      },
+      "AI-02": {
+        "values": [
+          "conditional"
+        ],
+        "evidence": [
+          "use of any such code-generating tool for any part of any CpS 110 assignment without prior approval by the instructor constitutes cheating."
+        ]
+      },
+      "AI-03": {
+        "values": [
+          "not stated"
+        ],
+        "evidence": []
+      },
+      "AI-04a": {
+        "values": [
+          "not stated"
+        ],
+        "evidence": []
+      },
+      "AI-04b": {
+        "values": [
+          "not stated"
+        ],
+        "evidence": []
+      },
+      "AI-05a": {
+        "values": [
+          "not stated"
+        ],
+        "evidence": []
+      },
+      "AI-05b": {
+        "values": [
+          "not stated"
+        ],
+        "evidence": []
+      },
+      "AI-06": {
+        "values": [
+          "referenced university policy"
+        ],
+        "evidence": [
+          "Evidence of such tool usage will be treated and reported accordingly."
+        ]
+      }
+    }
+  },
+  "validation_errors": [],
+  "schema_and_quote_valid": true,
+  "repair_attempts": 0
+}

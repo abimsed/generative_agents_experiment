@@ -1,0 +1,71 @@
+{
+  "policy_id": "v3_schedule",
+  "schema_version": "1.0.0",
+  "rule_set_name": "help_seeking",
+  "model": "qwen3.5:9b",
+  "seed": 42,
+  "generated_utc": "2026-11-09T22:48:34.747481+00:00",
+  "policy_text": "Instructor: John Doe\nOffice: CS Building, Room 210\nMWF 10am (others by appointment)",
+  "analysis": {
+    "classifications": {
+      "HS-01": {
+        "value": [
+          "office_hours"
+        ],
+        "evidence": [
+          "MWF 10am (others by appointment)"
+        ]
+      },
+      "HS-02": {
+        "value": "directly_in_syllabus",
+        "evidence": [
+          "MWF 10am (others by appointment)"
+        ]
+      },
+      "HS-03a": {
+        "value": "partially_available",
+        "evidence": [
+          "Office: CS Building, Room 210",
+          "MWF 10am (others by appointment)"
+        ]
+      },
+      "HS-03b": {
+        "value": "unclear",
+        "evidence": [
+          "(others by appointment)"
+        ]
+      },
+      "HS-04": {
+        "value": "not stated",
+        "evidence": []
+      },
+      "HS-05": {
+        "value": [
+          "not stated"
+        ],
+        "evidence": []
+      },
+      "HS-06": {
+        "value": "not stated",
+        "evidence": []
+      },
+      "HS-07": {
+        "value": "absent",
+        "evidence": []
+      }
+    }
+  },
+  "schema_and_evidence_valid": true,
+  "validation_errors": [],
+  "semantic_review_flags": [],
+  "repair_attempts": 1,
+  "initial_validation_errors": [
+    "HS-01: contradictory or repeated category"
+  ],
+  "initial_semantic_review_flags": [],
+  "human_review_required": true,
+  "reference_comparison": {
+    "reference_status": "proposed_researcher_reference_requires_team_review",
+    "mismatches": []
+  }
+}

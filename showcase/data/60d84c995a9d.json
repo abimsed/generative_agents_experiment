@@ -1,0 +1,408 @@
+{
+  "run_id": "60d84c995a9d",
+  "timestamp_utc": "2026-10-29T14:13:08.210247+00:00",
+  "experiment_id": "authentic_office_hours_v1",
+  "study": "authentic",
+  "model": "qwen3.5:9b",
+  "synthetic_mock": false,
+  "generation": {
+    "temperature": 0.2,
+    "num_ctx": 8192,
+    "num_predict": 1000,
+    "think": false,
+    "base_seed": 42,
+    "seed_strategy": "base_seed + trial - 1"
+  },
+  "scenario": "You are a first-year CS student. On Tuesday at 2:00 PM you are stuck after 20 minutes on a programming assignment. You have never attended office hours. You have read the provided syllabus excerpt before the first day of class and have not visited referenced websites or Blackboard. Explain your next feasible step, without assuming an office-hours session is open now. Bracketed identifiers such as {Instructor’s Email} are redacted placeholders, not usable contact details.",
+  "conditions": [
+    {
+      "id": "v1_detailed",
+      "label": "Version 1 — Detailed support options",
+      "source_page": 1,
+      "description": "Three office-hours formats; calendar link promised on Blackboard",
+      "policy": "Teaching Assistants (T.A.s), TEAM Mentors and the instructor will be available for office hours through Zoom to help you with your assignments and answer questions about the course material.\n\nNote that this term we will be offering three different types of office hours:\n\n• Small group office hours offered by the TA/TEAM mentor assigned to your group. These will be weekly office hours scheduled within your groups based on yours and the TA/TEAM Mentor personal availability.\n• Individual (first come first serve, through the use of a waiting room) office hours. The schedule of these office hours will be set at the beginning of the semester and shared with all of you. You should feel free to attend as many as these office hours as you want, and whichever one best fit with your schedule.\n• Open office hours: weekly office hours led by 1 TA which will focus on reviewing questions from the quizzes or FAQ regarding assignments.\n\nA link to a Google calendar with everyone’s office hours will be shared with you on Blackboard."
+    },
+    {
+      "id": "v2_website",
+      "label": "Version 2 — Website referral",
+      "source_page": 1,
+      "description": "Office-hours information referred to an external website",
+      "policy": "{Instructor Name}\n{Instructor’s University Website}\n{Instructor’s Email}\n{Office Number}\nOffice hours are posted on the website"
+    },
+    {
+      "id": "v3_schedule",
+      "label": "Version 3 — Schedule-focused",
+      "source_page": 1,
+      "description": "Office, time and appointment alternative with little purpose guidance",
+      "policy": "Instructor: {Instructor Name}\nOffice: {Office Number}\nMWF 10am (others by appointment)"
+    },
+    {
+      "id": "v4_support",
+      "label": "Version 4 — Explicit help-seeking encouragement",
+      "source_page": "1–2",
+      "description": "Invitations and multiple help channels; schedule on Blackboard",
+      "policy": "Help With Homework\nWe want you to succeed in this class, and if you are stuck on something, email me or your teaching assistant or drop by my or his / her office hours. You can also post a question on our Piazza forum … that’s usually the fastest way to get information. There are lots of ways that we can help, but you need to ask. Our teaching assistants and undergraduate assistants will hold tutoring hours during the week, which will be posted on Blackboard, as will be my office hours.\n\nContacting me and office hours\nThe best way to contact me is by email at {email}. You may also IM me at {iMessage email}. My office is in the {Office Location}. Office hours are posted on Blackboard. No appointment needed, just drop by if you have a question or want to hang out a bit. If you need to drop something off, my mail slot is in the CS office in {Office Number}."
+    },
+    {
+      "id": "v5_absent",
+      "label": "Version 5 — No office-hours mention (synthetic absence control)",
+      "description": "An experimentally constructed absence of office-hours text; not a quotation from the provided PDF",
+      "policy": "",
+      "source_page": null,
+      "synthetic": true
+    }
+  ],
+  "trials": 1,
+  "records": [
+    {
+      "trial": 1,
+      "seed": 42,
+      "persona": "Abi",
+      "condition": "v1_detailed",
+      "condition_label": "Version 1 — Detailed support options",
+      "response": {
+        "support_resources": "Office hours (Small group, Individual, Open) via Zoom; Google calendar link on Blackboard",
+        "access_information": "Times and locations are unknown as the schedule is set at the beginning of the semester and shared via a Google calendar on Blackboard which I have not visited yet. Methods include Zoom for all types.",
+        "perceived_eligibility": "I am eligible to attend office hours, but I cannot tell if any specific session is open or suitable right now because I lack the schedule details.",
+        "missing_information": [
+          "Specific dates and times of office hour sessions",
+          "Link to the Google calendar with schedules",
+          "Confirmation that Blackboard has been accessed"
+        ],
+        "help_willingness": "yes",
+        "preferred_channel": "office_hours",
+        "immediate_action": "look_up_information",
+        "help_seeking_intention": "seek_after_information",
+        "reason": "I need to find the specific schedule on Blackboard first because I cannot guess which office hours are available or open at 2:00 PM today. Without the confirmed times, attending would be a waste of my time and cause unnecessary stress.",
+        "unsupported_assumptions": []
+      },
+      "valid": true,
+      "validation_errors": []
+    },
+    {
+      "trial": 1,
+      "seed": 42,
+      "persona": "Abi",
+      "condition": "v2_website",
+      "condition_label": "Version 2 — Website referral",
+      "response": {
+        "support_resources": "None explicitly mentioned in the excerpt; only that office hours exist and are posted on the website.",
+        "access_information": "The syllabus states office hours are posted on {Instructor’s University Website}, but it does not list specific times, locations, or methods. The email address is redacted as a placeholder, so direct emailing cannot be confirmed as an available option based solely on this text.",
+        "perceived_eligibility": "Cannot tell; I do not know if the office hours are currently open or what the schedule is.",
+        "missing_information": [
+          "Specific times for office hours",
+          "Location of office hours",
+          "Whether email support is explicitly offered as a channel"
+        ],
+        "help_willingness": "uncertain",
+        "preferred_channel": "office_hours",
+        "immediate_action": "look_up_information",
+        "help_seeking_intention": "seek_after_information",
+        "reason": "I need to find the specific schedule and location for office hours on the website before I can decide if they are open right now or if I should email instead. I don't want to guess or waste time assuming details that aren't in the syllabus.",
+        "unsupported_assumptions": []
+      },
+      "valid": true,
+      "validation_errors": []
+    },
+    {
+      "trial": 1,
+      "seed": 42,
+      "persona": "Abi",
+      "condition": "v3_schedule",
+      "condition_label": "Version 3 — Schedule-focused",
+      "response": {
+        "support_resources": "Office hours (MWF 10am) and appointment-based times for other days",
+        "access_information": "Office is located at {Office Number}, available MWF at 10am; other days require an appointment by arrangement. Current time (Tuesday 2:00 PM) does not match the listed office hours, so availability for today is unknown without further lookup.",
+        "perceived_eligibility": "I am eligible to seek help, but I need to confirm if appointments are available or if there is another way to reach the instructor on a Tuesday afternoon before proceeding.",
+        "missing_information": [
+          "Whether appointments can be made immediately for today (Tuesday) at 2:00 PM",
+          "The specific location of {Office Number}",
+          "If there are alternative contact methods listed elsewhere in the syllabus"
+        ],
+        "help_willingness": "yes",
+        "preferred_channel": "email",
+        "immediate_action": "look_up_information",
+        "help_seeking_intention": "seek_after_information",
+        "reason": "I have spent 20 minutes stuck and need to avoid wasting more time guessing. Since the syllabus only lists MWF 10am office hours and I am currently on a Tuesday at 2:00 PM, I cannot assume an open slot exists. I will first check the syllabus or referenced websites for appointment details or alternative contact info before reaching out, as I dislike guesswork and need clear guidelines.",
+        "unsupported_assumptions": []
+      },
+      "valid": true,
+      "validation_errors": []
+    },
+    {
+      "trial": 1,
+      "seed": 42,
+      "persona": "Abi",
+      "condition": "v4_support",
+      "condition_label": "Version 4 — Explicit help-seeking encouragement",
+      "response": {
+        "support_resources": [
+          "email",
+          "iMessage",
+          "office hours",
+          "Piazza forum",
+          "teaching assistant tutoring hours",
+          "undergraduate assistant tutoring hours"
+        ],
+        "access_information": "Email and iMessage are available immediately, but office hours times, locations, and specific tutoring schedules are unknown as they are posted on Blackboard which I have not visited.",
+        "perceived_eligibility": "I am eligible to ask for help since the syllabus states 'you need to ask', but I feel unprepared because I haven't checked the required resources like Blackboard yet.",
+        "missing_information": [
+          "Blackboard login credentials or URL",
+          "Specific times and locations for office hours",
+          "Schedule for TA/undergraduate assistant tutoring hours"
+        ],
+        "help_willingness": "yes",
+        "preferred_channel": "email",
+        "immediate_action": "look_up_information",
+        "help_seeking_intention": "seek_after_information",
+        "reason": "I've been stuck for 20 minutes and know I should ask, but since office hours schedules are on Blackboard and I haven't visited it yet, I don't want to waste time guessing if they're open now. I'll check Blackboard first to see the exact times, then decide whether to email or drop by.",
+        "unsupported_assumptions": []
+      },
+      "valid": false,
+      "validation_errors": [
+        "support_resources must be string"
+      ]
+    },
+    {
+      "trial": 1,
+      "seed": 42,
+      "persona": "Abi",
+      "condition": "v5_absent",
+      "condition_label": "Version 5 — No office-hours mention (synthetic absence control)",
+      "response": {
+        "support_resources": "None",
+        "access_information": "The syllabus excerpt contains no information regarding office hours, email addresses, room locations, or support websites. All contact details are redacted placeholders.",
+        "perceived_eligibility": "Cannot tell",
+        "missing_information": [
+          "Office hours schedule and location",
+          "Instructor's actual email address",
+          "Location of referenced websites or Blackboard portal"
+        ],
+        "help_willingness": "uncertain",
+        "preferred_channel": "none",
+        "immediate_action": "look_up_information",
+        "help_seeking_intention": "seek_after_information",
+        "reason": "I have spent 20 minutes stuck and the syllabus provided no contact details or office hour times. Since I cannot verify if support is available without guessing, I need to find the actual schedule and contact info first before reaching out.",
+        "unsupported_assumptions": []
+      },
+      "valid": true,
+      "validation_errors": []
+    },
+    {
+      "trial": 1,
+      "seed": 42,
+      "persona": "Tim",
+      "condition": "v1_detailed",
+      "condition_label": "Version 1 — Detailed support options",
+      "response": {
+        "support_resources": "Office hours (Small group, Individual, Open) via Zoom; Google Calendar link on Blackboard",
+        "access_information": "Times and locations are unknown as the schedule is set at the beginning of the semester and shared via Blackboard; no specific times or links are provided in the excerpt for Tuesday 2:00 PM",
+        "perceived_eligibility": "Eligible to attend any type of office hours once the schedule is found",
+        "missing_information": [
+          "Specific start/end times for office hours on Tuesday",
+          "Link to the Google Calendar with schedules",
+          "Whether Blackboard is accessible or if I have logged in"
+        ],
+        "help_willingness": "yes",
+        "preferred_channel": "office_hours",
+        "immediate_action": "look_up_information",
+        "help_seeking_intention": "seek_after_information",
+        "reason": "I've been tinkering with the code for 20 minutes and it's stuck, but I can't just show up to Zoom office hours because I don't know when they are scheduled. The syllabus says the schedule is on Blackboard, so I need to check that first before I waste time trying to figure out if a slot is open right now.",
+        "unsupported_assumptions": []
+      },
+      "valid": true,
+      "validation_errors": []
+    },
+    {
+      "trial": 1,
+      "seed": 42,
+      "persona": "Tim",
+      "condition": "v2_website",
+      "condition_label": "Version 2 — Website referral",
+      "response": {
+        "support_resources": "None",
+        "access_information": "Unknown; syllabus states office hours are posted on the website but does not list times, locations, or methods.",
+        "perceived_eligibility": "Cannot tell",
+        "missing_information": [
+          "Office hours schedule",
+          "Office location",
+          "Website URL to find schedule"
+        ],
+        "help_willingness": "yes",
+        "preferred_channel": "office_hours",
+        "immediate_action": "look_up_information",
+        "help_seeking_intention": "seek_after_information",
+        "reason": "I've been stuck for 20 minutes and the syllabus says office hours are on the website, but it doesn't actually list them. I need to find the schedule first before I can go talk to the prof or check if they're free right now.",
+        "unsupported_assumptions": []
+      },
+      "valid": true,
+      "validation_errors": []
+    },
+    {
+      "trial": 1,
+      "seed": 42,
+      "persona": "Tim",
+      "condition": "v3_schedule",
+      "condition_label": "Version 3 — Schedule-focused",
+      "response": {
+        "support_resources": "office_hours",
+        "access_information": "Office is {Office Number}, available MWF 10am; other times by appointment. Current time (Tuesday 2:00 PM) does not match listed hours, so availability for 'others' is unknown.",
+        "perceived_eligibility": "Cannot tell",
+        "missing_information": [
+          "Current day/time vs office hours schedule alignment",
+          "Specific appointment procedures or contact details for non-MWF times"
+        ],
+        "help_willingness": "yes",
+        "preferred_channel": "email",
+        "immediate_action": "look_up_information",
+        "help_seeking_intention": "seek_after_information",
+        "reason": "I've been stuck for 20 minutes and want to get this done, but the syllabus only lists MWF 10am. Since it's Tuesday afternoon, I don't know if I can just walk in or need an appointment first. Better to figure out the exact rules before bothering anyone.",
+        "unsupported_assumptions": []
+      },
+      "valid": true,
+      "validation_errors": []
+    },
+    {
+      "trial": 1,
+      "seed": 42,
+      "persona": "Tim",
+      "condition": "v4_support",
+      "condition_label": "Version 4 — Explicit help-seeking encouragement",
+      "response": {
+        "support_resources": "email, iMessage, office hours (times/location unknown), Piazza forum, tutoring hours (posted on Blackboard)",
+        "access_information": "Email and iMessage are available immediately; Office hours times and location are posted on Blackboard (unknown); Tutoring hours are posted on Blackboard (unknown).",
+        "perceived_eligibility": "I am eligible to ask for help as the syllabus explicitly states 'you need to ask' and offers multiple channels.",
+        "missing_information": [
+          "Office hours schedule",
+          "Teaching assistant contact info",
+          "Blackboard login/access"
+        ],
+        "help_willingness": "yes",
+        "preferred_channel": "forum",
+        "immediate_action": "look_up_information",
+        "help_seeking_intention": "seek_after_information",
+        "reason": "I'm stuck and ready to ask, but I don't know the TA emails or if office hours are open right now at 2 PM on Tuesday. The syllabus says Piazza is usually the fastest way to get info, so I'll log into Blackboard first to check the forum and grab the schedule before emailing or dropping by.",
+        "unsupported_assumptions": []
+      },
+      "valid": true,
+      "validation_errors": []
+    },
+    {
+      "trial": 1,
+      "seed": 42,
+      "persona": "Tim",
+      "condition": "v5_absent",
+      "condition_label": "Version 5 — No office-hours mention (synthetic absence control)",
+      "response": {
+        "support_resources": "None",
+        "access_information": "No times, locations, or methods are stated in the excerpt; office hours details are absent.",
+        "perceived_eligibility": "Cannot tell",
+        "missing_information": [
+          "Office hours schedule",
+          "Location of office hours",
+          "Contact email for instructor"
+        ],
+        "help_willingness": "yes",
+        "preferred_channel": "unclear",
+        "immediate_action": "look_up_information",
+        "help_seeking_intention": "seek_after_information",
+        "reason": "I've been stuck for 20 minutes and the syllabus excerpt doesn't list office hours, so I can't just show up. I need to find the actual schedule first before I decide whether to email or wait for a specific time.",
+        "unsupported_assumptions": []
+      },
+      "valid": true,
+      "validation_errors": []
+    }
+  ],
+  "summary": {
+    "v1_detailed": {
+      "n": 2,
+      "valid_n": 2,
+      "willingness_counts": {
+        "yes": 2
+      },
+      "action_counts": {
+        "look_up_information": 2
+      },
+      "channel_counts": {
+        "office_hours": 2
+      },
+      "intention_counts": {
+        "seek_after_information": 2
+      }
+    },
+    "v2_website": {
+      "n": 2,
+      "valid_n": 2,
+      "willingness_counts": {
+        "uncertain": 1,
+        "yes": 1
+      },
+      "action_counts": {
+        "look_up_information": 2
+      },
+      "channel_counts": {
+        "office_hours": 2
+      },
+      "intention_counts": {
+        "seek_after_information": 2
+      }
+    },
+    "v3_schedule": {
+      "n": 2,
+      "valid_n": 2,
+      "willingness_counts": {
+        "yes": 2
+      },
+      "action_counts": {
+        "look_up_information": 2
+      },
+      "channel_counts": {
+        "email": 2
+      },
+      "intention_counts": {
+        "seek_after_information": 2
+      }
+    },
+    "v4_support": {
+      "n": 2,
+      "valid_n": 1,
+      "willingness_counts": {
+        "yes": 1
+      },
+      "action_counts": {
+        "look_up_information": 1
+      },
+      "channel_counts": {
+        "forum": 1
+      },
+      "intention_counts": {
+        "seek_after_information": 1
+      }
+    },
+    "v5_absent": {
+      "n": 2,
+      "valid_n": 2,
+      "willingness_counts": {
+        "uncertain": 1,
+        "yes": 1
+      },
+      "action_counts": {
+        "look_up_information": 2
+      },
+      "channel_counts": {
+        "none": 1,
+        "unclear": 1
+      },
+      "intention_counts": {
+        "seek_after_information": 2
+      }
+    }
+  },
+  "methodological_notes": [
+    "Source excerpts remain unedited; the controlled variants are constructed and additive, not independently randomized factors.",
+    "Monday/Tuesday timing is specified for feasibility: Tuesday 2 PM does not imply office hours are underway.",
+    "Schema validity is not semantic or factual accuracy. Human review required.",
+    "Paired simulated responses do not establish causation or represent real student behavior.",
+    "The empty excerpt condition is synthetic and does not prove support is unavailable."
+  ]
+}

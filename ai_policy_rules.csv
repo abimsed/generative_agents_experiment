@@ -1,0 +1,20 @@
+O1: Can students determine whether AI tools are allowed?,,
+Rule ID,Rule,Coding criteria
+AI - 01,Determine whether the syllabus contains an AI-related policy,"Present, external reference, or not stated"
+AI - 02,Identify the stated permission level,"Allowed, prohibited, conditional, mixed by activity, unclear, or not stated"
+AI - 03,Check whether permission varies by assignment or activity,Activity-specific rules stated or not stated
+,,
+,,
+O2: Do students understand their responsibilities?,,
+Rule ID,Rule,Coding criteria
+AI - 04a,Determine whether AI use must be disclosed,"Required, optional, explicitly unnecessary, or not stated"
+AI - 04b,Identify documentation or attribution requirements,"Citation, prompt logs, tool names or not stated"
+AI - 05a,Identify whether students must verify the AI-generated work,Requirement stated or not stated
+AI - 05b,Identify whether students must take responsibility for AI-generated work,Requirement stated or not stated
+AI - 06,Identify stated consequences of violating the policy,"Explicit consequence, referenced university policy, or not stated"
+,,
+,,
+,,
+,,
+,,
+,,

@@ -1,0 +1,70 @@
+{
+  "policy_id": "v3_schedule",
+  "schema_version": "1.0.0",
+  "rule_set_name": "help_seeking",
+  "model": "qwen3.5:9b (original classification; evidence adapted, not rerun)",
+  "seed": 42,
+  "generated_utc": null,
+  "policy_text": "Instructor: Richard Dine\nOffice: CS Building, Room 209\nMWF 10am (others by appointment)",
+  "analysis": {
+    "classifications": {
+      "HS-01": {
+        "value": [
+          "office_hours"
+        ],
+        "evidence": [
+          "MWF 10am (others by appointment)"
+        ]
+      },
+      "HS-02": {
+        "value": "directly_in_syllabus",
+        "evidence": [
+          "MWF 10am (others by appointment)"
+        ]
+      },
+      "HS-03a": {
+        "value": "partially_available",
+        "evidence": [
+          "Office: CS Building, Room 209",
+          "MWF 10am (others by appointment)"
+        ]
+      },
+      "HS-03b": {
+        "value": "unclear",
+        "evidence": [
+          "(others by appointment)"
+        ]
+      },
+      "HS-04": {
+        "value": "not stated",
+        "evidence": []
+      },
+      "HS-05": {
+        "value": [
+          "not stated"
+        ],
+        "evidence": []
+      },
+      "HS-06": {
+        "value": "not stated",
+        "evidence": []
+      },
+      "HS-07": {
+        "value": "absent",
+        "evidence": []
+      }
+    }
+  },
+  "schema_and_evidence_valid": true,
+  "validation_errors": [],
+  "semantic_review_flags": [],
+  "repair_attempts": 1,
+  "initial_validation_errors": [
+    "HS-01: contradictory or repeated category"
+  ],
+  "initial_semantic_review_flags": [],
+  "human_review_required": true,
+  "coding_provenance": "adapted_from_original_qwen_v3_for_updated_policy_text; label values unchanged; evidence spans substituted and revalidated; requires independent human review",
+  "original_policy_sha256": "f458e08a59c15d922b36911c0b0d691f45ce85f399e25b158d095f625c98c8e3",
+  "updated_policy_sha256": "9c985585665e301e461544f1061269a080b053d78e8f38a17f68d88cd30ba9a7"
+}

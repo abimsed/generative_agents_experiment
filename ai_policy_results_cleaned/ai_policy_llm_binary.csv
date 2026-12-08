@@ -1,0 +1,105 @@
+﻿Syllabus ID,Rule ID,Permitted label,LLM selected
+S01,AI-01,Present,Y
+S01,AI-01,external reference,N
+S01,AI-01,not stated,N
+S01,AI-02,Allowed,N
+S01,AI-02,prohibited,N
+S01,AI-02,conditional,Y
+S01,AI-02,mixed by activity,N
+S01,AI-02,unclear,N
+S01,AI-02,not stated,N
+S01,AI-03,Activity-specific rules stated,N
+S01,AI-03,not stated,Y
+S01,AI-04a,Required,N
+S01,AI-04a,optional,N
+S01,AI-04a,explicitly unnecessary,N
+S01,AI-04a,not stated,Y
+S01,AI-04b,Citation,N
+S01,AI-04b,prompt logs,N
+S01,AI-04b,tool names,N
+S01,AI-04b,not stated,Y
+S01,AI-05a,Requirement stated,N
+S01,AI-05a,not stated,Y
+S01,AI-05b,Requirement stated,N
+S01,AI-05b,not stated,Y
+S01,AI-06,Explicit consequence,N
+S01,AI-06,referenced university policy,Y
+S01,AI-06,not stated,N
+S02,AI-01,Present,Y
+S02,AI-01,external reference,N
+S02,AI-01,not stated,N
+S02,AI-02,Allowed,N
+S02,AI-02,prohibited,Y
+S02,AI-02,conditional,Y
+S02,AI-02,mixed by activity,N
+S02,AI-02,unclear,N
+S02,AI-02,not stated,N
+S02,AI-03,Activity-specific rules stated,Y
+S02,AI-03,not stated,N
+S02,AI-04a,Required,N
+S02,AI-04a,optional,N
+S02,AI-04a,explicitly unnecessary,N
+S02,AI-04a,not stated,Y
+S02,AI-04b,Citation,Y
+S02,AI-04b,prompt logs,N
+S02,AI-04b,tool names,N
+S02,AI-04b,not stated,N
+S02,AI-05a,Requirement stated,N
+S02,AI-05a,not stated,Y
+S02,AI-05b,Requirement stated,N
+S02,AI-05b,not stated,Y
+S02,AI-06,Explicit consequence,Y
+S02,AI-06,referenced university policy,Y
+S02,AI-06,not stated,N
+S03,AI-01,Present,Y
+S03,AI-01,external reference,N
+S03,AI-01,not stated,N
+S03,AI-02,Allowed,N
+S03,AI-02,prohibited,N
+S03,AI-02,conditional,N
+S03,AI-02,mixed by activity,Y
+S03,AI-02,unclear,N
+S03,AI-02,not stated,N
+S03,AI-03,Activity-specific rules stated,Y
+S03,AI-03,not stated,N
+S03,AI-04a,Required,N
+S03,AI-04a,optional,N
+S03,AI-04a,explicitly unnecessary,N
+S03,AI-04a,not stated,Y
+S03,AI-04b,Citation,N
+S03,AI-04b,prompt logs,N
+S03,AI-04b,tool names,N
+S03,AI-04b,not stated,Y
+S03,AI-05a,Requirement stated,N
+S03,AI-05a,not stated,Y
+S03,AI-05b,Requirement stated,N
+S03,AI-05b,not stated,Y
+S03,AI-06,Explicit consequence,N
+S03,AI-06,referenced university policy,N
+S03,AI-06,not stated,Y
+S04,AI-01,Present,Y
+S04,AI-01,external reference,N
+S04,AI-01,not stated,N
+S04,AI-02,Allowed,Y
+S04,AI-02,prohibited,Y
+S04,AI-02,conditional,N
+S04,AI-02,mixed by activity,N
+S04,AI-02,unclear,N
+S04,AI-02,not stated,N
+S04,AI-03,Activity-specific rules stated,Y
+S04,AI-03,not stated,N
+S04,AI-04a,Required,Y
+S04,AI-04a,optional,N
+S04,AI-04a,explicitly unnecessary,N
+S04,AI-04a,not stated,N
+S04,AI-04b,Citation,Y
+S04,AI-04b,prompt logs,N
+S04,AI-04b,tool names,Y
+S04,AI-04b,not stated,N
+S04,AI-05a,Requirement stated,Y
+S04,AI-05a,not stated,N
+S04,AI-05b,Requirement stated,Y
+S04,AI-05b,not stated,N
+S04,AI-06,Explicit consequence,N
+S04,AI-06,referenced university policy,N
+S04,AI-06,not stated,Y

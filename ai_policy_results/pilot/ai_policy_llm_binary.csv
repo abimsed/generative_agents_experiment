@@ -1,0 +1,27 @@
+﻿Syllabus ID,Rule ID,Permitted label,LLM selected
+S01,AI-01,Present,Y
+S01,AI-01,external reference,N
+S01,AI-01,not stated,N
+S01,AI-02,Allowed,N
+S01,AI-02,prohibited,N
+S01,AI-02,conditional,Y
+S01,AI-02,mixed by activity,N
+S01,AI-02,unclear,N
+S01,AI-02,not stated,N
+S01,AI-03,Activity-specific rules stated,N
+S01,AI-03,not stated,Y
+S01,AI-04a,Required,N
+S01,AI-04a,optional,N
+S01,AI-04a,explicitly unnecessary,N
+S01,AI-04a,not stated,Y
+S01,AI-04b,Citation,N
+S01,AI-04b,prompt logs,N
+S01,AI-04b,tool names,N
+S01,AI-04b,not stated,Y
+S01,AI-05a,Requirement stated,N
+S01,AI-05a,not stated,Y
+S01,AI-05b,Requirement stated,N
+S01,AI-05b,not stated,Y
+S01,AI-06,Explicit consequence,N
+S01,AI-06,referenced university policy,Y
+S01,AI-06,not stated,N

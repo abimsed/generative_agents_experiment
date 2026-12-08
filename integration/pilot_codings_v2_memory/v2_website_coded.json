@@ -1,0 +1,78 @@
+{
+  "policy_id": "v2_website",
+  "schema_version": "1.0.0",
+  "rule_set_name": "help_seeking",
+  "model": "qwen3.5:9b",
+  "seed": 42,
+  "generated_utc": "2026-11-09T22:48:27.386486+00:00",
+  "policy_text": "John Doe\nhttps://example.edu/faculty/johndoe\njohndoe@example.edu\nCS Building, Room 210\nOffice hours are posted on the website",
+  "analysis": {
+    "classifications": {
+      "HS-01": {
+        "value": [
+          "office_hours",
+          "email"
+        ],
+        "evidence": [
+          "Office hours are posted on the website",
+          "johndoe@example.edu"
+        ]
+      },
+      "HS-02": {
+        "value": "on_another_platform",
+        "evidence": [
+          "Office hours are posted on the website"
+        ]
+      },
+      "HS-03a": {
+        "value": "not stated",
+        "evidence": []
+      },
+      "HS-03b": {
+        "value": "not applicable",
+        "evidence": []
+      },
+      "HS-04": {
+        "value": "not stated",
+        "evidence": []
+      },
+      "HS-05": {
+        "value": [
+          "not stated"
+        ],
+        "evidence": []
+      },
+      "HS-06": {
+        "value": "not stated",
+        "evidence": []
+      },
+      "HS-07": {
+        "value": "absent",
+        "evidence": []
+      }
+    }
+  },
+  "schema_and_evidence_valid": true,
+  "validation_errors": [],
+  "semantic_review_flags": [
+    "HS-03a: location/time is present despite not stated classification; review"
+  ],
+  "repair_attempts": 1,
+  "initial_validation_errors": [
+    "HS-01: contradictory or repeated category"
+  ],
+  "initial_semantic_review_flags": [
+    "HS-03a: location/time is present despite not stated classification; review"
+  ],
+  "human_review_required": true,
+  "reference_comparison": {
+    "reference_status": "proposed_researcher_reference_requires_team_review",
+    "mismatches": [
+      {
+        "rule_id": "HS-03a",
+        "model_value": "not stated",
+        "review_draft_value": "partially_available"
+      }
+    ]
+  }
+}

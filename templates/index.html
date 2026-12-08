@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Two-Agent Syllabus Lens</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <div class="eyebrow">Research prototype</div>
+      <h1>Two-Agent Syllabus Lens</h1>
+    </div>
+    <div class="mode-switch" id="modeSwitch" hidden>
+      <button data-mode="Abi" class="active">Abi</button>
+      <button data-mode="Tim">Tim</button>
+      <button data-mode="Compare">Compare</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="uploadPanel" class="upload-card">
+      <h2>Open a syllabus</h2>
+      <p>Upload a PDF. Every page is scanned, the document is segmented into readable passages and tables, and Abi and Tim react to the exact passage highlighted in the viewer.</p>
+      <form id="uploadForm">
+        <input id="pdfFile" type="file" accept="application/pdf" required />
+        <button type="submit">Analyze syllabus</button>
+      </form>
+      <p class="hint">For frontend-only testing, start the server with <code>MOCK_AGENTS=1</code>.</p>
+      <div id="status"></div>
+    </section>
+
+    <section id="workspace" class="workspace" hidden>
+      <aside class="topic-rail">
+        <div class="rail-heading">Coverage</div>
+        <div id="coveragePanel" class="coverage-panel"></div>
+        <div class="rail-heading sections-heading">Detected sections</div>
+        <div id="topicList"></div>
+      </aside>
+
+      <section class="viewer-shell">
+        <div class="viewer-toolbar">
+          <div id="filename"></div>
+          <div id="matchSummary"></div>
+        </div>
+        <div id="pages" class="pages"></div>
+      </section>
+
+      <aside id="reactionPanel" class="reaction-panel">
+        <div class="empty-state">
+          <div class="bubble-icon">💭</div>
+          <h3>Select a reaction marker</h3>
+          <p>Each marker is attached to the exact syllabus passage the agents read.</p>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+<script src="/static/app.js"></script>
+</body>
+</html>

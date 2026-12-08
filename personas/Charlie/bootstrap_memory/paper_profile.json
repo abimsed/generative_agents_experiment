@@ -1,0 +1,23 @@
+{
+  "name": "Charlie",
+  "role": "Learner",
+  "course": "Assigned dynamically by the A→B→C experiment",
+  "source_framework": "Jiang and Zhang (2025), Student Development Agent, Appendix profile structure",
+  "measurement_status": "SYNTHETIC_DEMONSTRATION_VALUES_NOT_REAL_QUESTIONNAIRE_RESPONSES",
+  "scale": "0–100; higher score indicates more of the named construct; no psychometric validation",
+  "non_cognitive_skills": {
+    "Motivation": 72,
+    "Academic Self-Efficacy": 61,
+    "Grit": 67,
+    "Self-Regulated Learning": 59,
+    "Technology Acceptance": 74
+  },
+  "personal_traits": {
+    "Neuroticism": 43,
+    "Conscientiousness": 65,
+    "Agreeableness": 68,
+    "Openness": 76,
+    "Extraversion": 50
+  },
+  "notes": "Illustrative, deliberately moderate, non-extreme profile for testing paper-aligned fields; numbers are researcher-assigned and not from a real student. Do not interpret generated change as measured development."
+}

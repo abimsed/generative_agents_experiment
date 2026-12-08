@@ -1,0 +1,89 @@
+{
+  "syllabus_id": "S04",
+  "rules_source": "/Users/abim/Downloads/generative_agents_experiment/ai_policy_rules.csv",
+  "model": "qwen3.5:9b",
+  "generated_utc": "2026-12-08T14:17:48.302785+00:00",
+  "source_text": "You must disclose any AI use (e.g., ChatGPT, Gemini, Claude, Copilot) on all submitted work. Include an AI statement at the end of each assignment outlining\n1) which problems you used AI on, and 2) how the AI output was used or adapted. If you did not use AI, include a simple statement that you did not use AI. \nTransparent and truthful disclosure will not affect your grade. \n\nYou are responsible for understanding and verifying any AI output. \n\nPermissible use \n\nExplaining lecture concepts and forming study guides \n\nGetting feedback and recommendations on improving your own work \n\nGenerating sample code to analyze data and produce visualizations \n\nProhibited use \n\nCopying assignment problems into AI tools and submitting the output as your own work \n\nUsing AI in a manner that results in a loss of agency in meeting learning objectives, where you substitute AI for your own critical thinking \n\nA good test is to see if you can describe how you arrived at your answer and the challenges you had in doing so. If you cannot do either, \nyou are losing agency and will likely do poorly on exams. Shortcuts are tempting, but you need to embrace the struggle to build the knowledge, skills, \nand resilience to be successful in graduate school. \n\nIf you are ever unsure whether a specific AI use is permissible, please ask me. We are all learning how to use these tools properly, and I am learning with you. ",
+  "analysis": {
+    "classifications": {
+      "AI-01": {
+        "values": [
+          "Present"
+        ],
+        "evidence": [
+          "You must disclose any AI use (e.g., ChatGPT, Gemini, Claude, Copilot) on all submitted work.",
+          "Include an AI statement at the end of each assignment outlining 1) which problems you used AI on, and 2) how the AI output was used or adapted."
+        ]
+      },
+      "AI-02": {
+        "values": [
+          "Allowed",
+          "prohibited"
+        ],
+        "evidence": [
+          "Permissible use Explaining lecture concepts and forming study guides Getting feedback and recommendations on improving your own work Generating sample code to analyze data and produce visualizations",
+          "Prohibited use Copying assignment problems into AI tools and submitting the output as your own work Using AI in a manner that results in a loss of agency in meeting learning objectives, where you substitute AI for your own critical thinking"
+        ]
+      },
+      "AI-03": {
+        "values": [
+          "Activity-specific rules stated"
+        ],
+        "evidence": [
+          "Permissible use Explaining lecture concepts and forming study guides Getting feedback and recommendations on improving your own work Generating sample code to analyze data and produce visualizations",
+          "Prohibited use Copying assignment problems into AI tools and submitting the output as your own work Using AI in a manner that results in a loss of agency in meeting learning objectives, where you substitute AI for your own critical thinking"
+        ]
+      },
+      "AI-04a": {
+        "values": [
+          "Required"
+        ],
+        "evidence": [
+          "You must disclose any AI use (e.g., ChatGPT, Gemini, Claude, Copilot) on all submitted work."
+        ]
+      },
+      "AI-04b": {
+        "values": [
+          "Citation",
+          "tool names"
+        ],
+        "evidence": [
+          "You must disclose any AI use (e.g., ChatGPT, Gemini, Claude, Copilot) on all submitted work.",
+          "Include an AI statement at the end of each assignment outlining 1) which problems you used AI on, and 2) how the AI output was used or adapted."
+        ]
+      },
+      "AI-05a": {
+        "values": [
+          "Requirement stated"
+        ],
+        "evidence": [
+          "You are responsible for understanding and verifying any AI output."
+        ]
+      },
+      "AI-05b": {
+        "values": [
+          "Requirement stated"
+        ],
+        "evidence": [
+          "You are responsible for understanding and verifying any AI output."
+        ]
+      },
+      "AI-06": {
+        "values": [
+          "not stated"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "validation_errors": [
+    "AI-01: quotation not found verbatim in source: 'Include an AI statement at the end of each assignment outlining 1'",
+    "AI-02: quotation not found verbatim in source: 'Permissible use Explaining lecture concepts and forming study gui'",
+    "AI-02: quotation not found verbatim in source: 'Prohibited use Copying assignment problems into AI tools and subm'",
+    "AI-03: quotation not found verbatim in source: 'Permissible use Explaining lecture concepts and forming study gui'",
+    "AI-03: quotation not found verbatim in source: 'Prohibited use Copying assignment problems into AI tools and subm'",
+    "AI-04b: quotation not found verbatim in source: 'Include an AI statement at the end of each assignment outlining 1'"
+  ],
+  "schema_and_quote_valid": false,
+  "repair_attempts": 1
+}

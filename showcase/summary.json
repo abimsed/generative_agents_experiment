@@ -1,0 +1,36 @@
+{
+  "constructed": {
+    "Abi_barrier_present": {
+      "yes": 0,
+      "total": 10,
+      "confidence": {
+        "Low": 10
+      }
+    },
+    "Abi_barrier_reduced": {
+      "yes": 10,
+      "total": 10,
+      "confidence": {
+        "Moderate": 10
+      }
+    },
+    "Tim_barrier_present": {
+      "yes": 7,
+      "total": 10,
+      "confidence": {
+        "High": 9,
+        "Moderate": 1
+      }
+    },
+    "Tim_barrier_reduced": {
+      "yes": 10,
+      "total": 10,
+      "confidence": {
+        "High": 10
+      }
+    }
+  },
+  "authentic_run": "60d84c995a9d",
+  "controlled_run": "4b1d0be61fd3",
+  "original_run": "da4225bde60b"
+}

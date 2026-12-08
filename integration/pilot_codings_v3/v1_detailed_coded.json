@@ -1,0 +1,86 @@
+{
+  "policy_id": "v1_detailed",
+  "schema_version": "1.0.0",
+  "rule_set_name": "help_seeking",
+  "model": "qwen3.5:9b",
+  "seed": 42,
+  "generated_utc": "2026-11-09T22:48:20.346942+00:00",
+  "policy_text": "Teaching Assistants (T.A.s), TEAM Mentors and the instructor will be available for office hours through Zoom to help you with your assignments and answer questions about the course material.\n\nNote that this term we will be offering three different types of office hours:\n\n• Small group office hours offered by the TA/TEAM mentor assigned to your group. These will be weekly office hours scheduled within your groups based on yours and the TA/TEAM Mentor personal availability.\n• Individual (first come first serve, through the use of a waiting room) office hours. The schedule of these office hours will be set at the beginning of the semester and shared with all of you. You should feel free to attend as many as these office hours as you want, and whichever one best fit with your schedule.\n• Open office hours: weekly office hours led by 1 TA which will focus on reviewing questions from the quizzes or FAQ regarding assignments.\n\nA link to a Google calendar with everyone’s office hours will be shared with you on Blackboard.",
+  "analysis": {
+    "classifications": {
+      "HS-01": {
+        "value": [
+          "office_hours",
+          "ta_support"
+        ],
+        "evidence": [
+          "Teaching Assistants (T.A.s), TEAM Mentors and the instructor will be available for office hours through Zoom",
+          "Small group office hours offered by the TA/TEAM mentor assigned to your group.",
+          "Open office hours: weekly office hours led by 1 TA"
+        ]
+      },
+      "HS-02": {
+        "value": "on_another_platform",
+        "evidence": [
+          "A link to a Google calendar with everyone's office hours will be shared with you on Blackboard."
+        ]
+      },
+      "HS-03a": {
+        "value": "partially_available",
+        "evidence": [
+          "Small group office hours offered by the TA/TEAM mentor assigned to your group. These will be weekly office hours scheduled within your groups based on yours and the TA/TEAM Mentor personal availability.",
+          "Individual (first come first serve, through the use of a waiting room) office hours. The schedule of these office hours will be set at the beginning of the semester and shared with all of you."
+        ]
+      },
+      "HS-03b": {
+        "value": "unclear",
+        "evidence": [
+          "based on yours and the TA/TEAM Mentor personal availability"
+        ]
+      },
+      "HS-04": {
+        "value": "explicit",
+        "evidence": [
+          "to help you with your assignments and answer questions about the course material."
+        ]
+      },
+      "HS-05": {
+        "value": [
+          "assignment_help",
+          "concept_clarification"
+        ],
+        "evidence": [
+          "help you with your assignments and answer questions about the course material.",
+          "Open office hours: weekly office hours led by 1 TA which will focus on reviewing questions from the quizzes or FAQ regarding assignments."
+        ]
+      },
+      "HS-06": {
+        "value": "not stated",
+        "evidence": []
+      },
+      "HS-07": {
+        "value": "present",
+        "evidence": [
+          "You should feel free to attend as many as these office hours as you want"
+        ]
+      }
+    }
+  },
+  "schema_and_evidence_valid": true,
+  "validation_errors": [],
+  "semantic_review_flags": [],
+  "repair_attempts": 0,
+  "initial_validation_errors": [],
+  "initial_semantic_review_flags": [],
+  "human_review_required": true,
+  "reference_comparison": {
+    "reference_status": "proposed_researcher_reference_requires_team_review",
+    "mismatches": [
+      {
+        "rule_id": "HS-03b",
+        "model_value": "unclear",
+        "review_draft_value": "not applicable"
+      }
+    ]
+  }
+}

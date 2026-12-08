@@ -1,0 +1,110 @@
+{
+  "policy_id": "v4_support",
+  "schema_version": "1.0.0",
+  "rule_set_name": "help_seeking",
+  "model": "qwen3.5:9b",
+  "seed": 42,
+  "generated_utc": "2026-11-09T22:48:39.971575+00:00",
+  "policy_text": "Help With Homework\nWe want you to succeed in this class, and if you are stuck on something, email me or your teaching assistant or drop by my or his / her office hours. You can also post a question on our Piazza forum … that’s usually the fastest way to get information. There are lots of ways that we can help, but you need to ask. Our teaching assistants and undergraduate assistants will hold tutoring hours during the week, which will be posted on Blackboard, as will be my office hours.\n\nContacting me and office hours\nThe best way to contact me is by email at johndoe@example.edu. You may also IM me at johndoe@example.edu. My office is in the CS Building, Room 210. Office hours are posted on Blackboard. No appointment needed, just drop by if you have a question or want to hang out a bit. If you need to drop something off, my mail slot is in the CS office in CS Building, Room 210.",
+  "analysis": {
+    "classifications": {
+      "HS-01": {
+        "value": [
+          "email",
+          "ta_support",
+          "discussion_board"
+        ],
+        "evidence": [
+          "email me or your teaching assistant",
+          "post a question on our Piazza forum",
+          "Our teaching assistants and undergraduate assistants will hold tutoring hours"
+        ]
+      },
+      "HS-02": {
+        "value": "on_another_platform",
+        "evidence": [
+          "Office hours are posted on Blackboard.",
+          "tutoring hours during the week, which will be posted on Blackboard"
+        ]
+      },
+      "HS-03a": {
+        "value": "partially_available",
+        "evidence": [
+          "My office is in the CS Building, Room 210.",
+          "No appointment needed, just drop by if you have a question"
+        ]
+      },
+      "HS-03b": {
+        "value": "not applicable",
+        "evidence": [
+          "No appointment needed, just drop by if you have a question"
+        ]
+      },
+      "HS-04": {
+        "value": "explicit",
+        "evidence": [
+          "Help With Homework",
+          "if you are stuck on something"
+        ]
+      },
+      "HS-05": {
+        "value": [
+          "assignment_help",
+          "concept_clarification"
+        ],
+        "evidence": [
+          "Help With Homework",
+          "if you are stuck on something"
+        ]
+      },
+      "HS-06": {
+        "value": "not stated",
+        "evidence": []
+      },
+      "HS-07": {
+        "value": "present",
+        "evidence": [
+          "We want you to succeed in this class, and if you are stuck on something, email me or your teaching assistant or drop by my or his / her office hours."
+        ]
+      }
+    }
+  },
+  "schema_and_evidence_valid": true,
+  "validation_errors": [],
+  "semantic_review_flags": [],
+  "repair_attempts": 0,
+  "initial_validation_errors": [],
+  "initial_semantic_review_flags": [],
+  "human_review_required": true,
+  "reference_comparison": {
+    "reference_status": "proposed_researcher_reference_requires_team_review",
+    "mismatches": [
+      {
+        "rule_id": "HS-01",
+        "model_value": [
+          "email",
+          "ta_support",
+          "discussion_board"
+        ],
+        "review_draft_value": [
+          "office_hours",
+          "email",
+          "ta_support",
+          "discussion_board",
+          "university_resources"
+        ]
+      },
+      {
+        "rule_id": "HS-05",
+        "model_value": [
+          "assignment_help",
+          "concept_clarification"
+        ],
+        "review_draft_value": [
+          "assignment_help",
+          "general_mentoring"
+        ]
+      }
+    ]
+  }
+}

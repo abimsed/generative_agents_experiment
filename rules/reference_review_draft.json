@@ -1,0 +1,223 @@
+{
+  "status": "proposed_researcher_reference_requires_team_review",
+  "rule_set_name": "help_seeking",
+  "schema_version": "1.0.0",
+  "notes": [
+    "These labels are an initial research-team review draft, not ground truth or independent human agreement.",
+    "Source excerpts are incomplete course context; not stated means not stated in the excerpt.",
+    "HS-02 uses a single code for where the office-hours schedule is located even if contact information is direct.",
+    "HS-03a uses partially_available when any required access detail is omitted from the excerpt; discuss treatment of normal drop-in hours separately.",
+    "HS-01 university_resources includes explicitly mentioned tutoring hours in V4; confirm taxonomy with team.",
+    "HS-05 V4 assignment_help is supported by the Help With Homework heading; general_mentoring by invitation to hang out."
+  ],
+  "policies": {
+    "v1_detailed": {
+      "classifications": {
+        "HS-01": {
+          "value": [
+            "office_hours",
+            "ta_support"
+          ],
+          "evidence": [
+            "Teaching Assistants (T.A.s), TEAM Mentors and the instructor will be available for office hours through Zoom"
+          ]
+        },
+        "HS-02": {
+          "value": "on_another_platform",
+          "evidence": [
+            "A link to a Google calendar with everyone’s office hours will be shared with you on Blackboard."
+          ]
+        },
+        "HS-03a": {
+          "value": "partially_available",
+          "evidence": [
+            "A link to a Google calendar with everyone’s office hours will be shared with you on Blackboard."
+          ]
+        },
+        "HS-03b": {
+          "value": "not applicable",
+          "evidence": []
+        },
+        "HS-04": {
+          "value": "explicit",
+          "evidence": [
+            "to help you with your assignments and answer questions about the course material."
+          ]
+        },
+        "HS-05": {
+          "value": [
+            "assignment_help",
+            "concept_clarification"
+          ],
+          "evidence": [
+            "help you with your assignments and answer questions about the course material."
+          ]
+        },
+        "HS-06": {
+          "value": "not stated",
+          "evidence": []
+        },
+        "HS-07": {
+          "value": "present",
+          "evidence": [
+            "You should feel free to attend as many as these office hours as you want"
+          ]
+        }
+      }
+    },
+    "v2_website": {
+      "classifications": {
+        "HS-01": {
+          "value": [
+            "office_hours",
+            "email"
+          ],
+          "evidence": [
+            "johndoe@example.edu"
+          ]
+        },
+        "HS-02": {
+          "value": "on_another_platform",
+          "evidence": [
+            "Office hours are posted on the website"
+          ]
+        },
+        "HS-03a": {
+          "value": "partially_available",
+          "evidence": [
+            "CS Building, Room 210"
+          ]
+        },
+        "HS-03b": {
+          "value": "not applicable",
+          "evidence": []
+        },
+        "HS-04": {
+          "value": "not stated",
+          "evidence": []
+        },
+        "HS-05": {
+          "value": [
+            "not stated"
+          ],
+          "evidence": []
+        },
+        "HS-06": {
+          "value": "not stated",
+          "evidence": []
+        },
+        "HS-07": {
+          "value": "absent",
+          "evidence": []
+        }
+      }
+    },
+    "v3_schedule": {
+      "classifications": {
+        "HS-01": {
+          "value": [
+            "office_hours"
+          ],
+          "evidence": [
+            "MWF 10am (others by appointment)"
+          ]
+        },
+        "HS-02": {
+          "value": "directly_in_syllabus",
+          "evidence": [
+            "MWF 10am (others by appointment)"
+          ]
+        },
+        "HS-03a": {
+          "value": "partially_available",
+          "evidence": [
+            "MWF 10am (others by appointment)"
+          ]
+        },
+        "HS-03b": {
+          "value": "unclear",
+          "evidence": [
+            "others by appointment"
+          ]
+        },
+        "HS-04": {
+          "value": "not stated",
+          "evidence": []
+        },
+        "HS-05": {
+          "value": [
+            "not stated"
+          ],
+          "evidence": []
+        },
+        "HS-06": {
+          "value": "not stated",
+          "evidence": []
+        },
+        "HS-07": {
+          "value": "absent",
+          "evidence": []
+        }
+      }
+    },
+    "v4_support": {
+      "classifications": {
+        "HS-01": {
+          "value": [
+            "office_hours",
+            "email",
+            "ta_support",
+            "discussion_board",
+            "university_resources"
+          ],
+          "evidence": [
+            "email me or your teaching assistant or drop by my or his / her office hours"
+          ]
+        },
+        "HS-02": {
+          "value": "on_another_platform",
+          "evidence": [
+            "Office hours are posted on Blackboard."
+          ]
+        },
+        "HS-03a": {
+          "value": "partially_available",
+          "evidence": [
+            "Office hours are posted on Blackboard."
+          ]
+        },
+        "HS-03b": {
+          "value": "not applicable",
+          "evidence": [
+            "No appointment needed"
+          ]
+        },
+        "HS-04": {
+          "value": "explicit",
+          "evidence": [
+            "We want you to succeed in this class, and if you are stuck on something"
+          ]
+        },
+        "HS-05": {
+          "value": [
+            "assignment_help",
+            "general_mentoring"
+          ],
+          "evidence": [
+            "Help With Homework"
+          ]
+        },
+        "HS-06": {
+          "value": "not stated",
+          "evidence": []
+        },
+        "HS-07": {
+          "value": "present",
+          "evidence": [
+            "We want you to succeed in this class, and if you are stuck on something"
+          ]
+        }
+      }
+    }
+  }
+}

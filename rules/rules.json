@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0.0",
+  "rule_set_name": "help_seeking",
+  "rules": [
+    {
+        "rules_id": "HS-01",
+        "rule": "Identify whether help-seeking resources are mentioned",
+        "coding_criteria": [
+            "office_hours",
+            "email",
+            "ta_support",
+            "discussion_board",
+            "university_resources",
+            "not stated"
+          ]
+        },
+         {
+          "rules_id": "HS-02",
+          "rule": "Determine where access information is provided",
+          "coding_criteria": [
+            "directly_in_syllabus",
+            "on_another_platform",
+            "not stated"
+          ]
+        },
+         {
+          "rules_id": "HS-03a",
+          "rule": "Identify whether time, location, and access procedure are specified",
+          "coding_criteria": [
+            "available",
+            "partially_available",
+            "not stated"
+          ]
+        },
+         {
+          "rules_id": "HS-03b",
+          "rule": "If an appointment is required or offered, check whether the procedure is explained",
+          "coding_criteria": [
+            "procedure_stated",
+            "unclear",
+            "not applicable"
+          ]
+        },
+         {
+          "rules_id": "HS-04",
+          "rule": "Check whether the syllabus explains the purpose of support",
+          "coding_criteria": [
+            "explicit",
+            "implied",
+            "not stated"
+          ]
+        },
+        {
+          "rules_id": "HS-05",
+          "rule": "Check whether assignments, course questions, or other appropriate uses are identified",
+          "coding_criteria": [
+            "assignment_help",
+            "concept_clarification",
+            "exam_review",
+            "general_mentoring",
+            "grade_inquiry",
+            "not stated"
+          ]
+        },
+          {
+          "rules_id": "HS-06",
+          "rule": "Check whether the syllabus sets prerequisties for requesting help",
+          "coding_criteria": [
+            "prior_attempts_required",
+            "recommended",
+            "explicitly_unnecessary",
+            "not stated"
+          ]
+        },
+            {
+          "rules_id": "HS-07",
+          "rule": "Identify explicit encourgement to seek help",
+          "coding_criteria": [
+            "present",
+            "absent",
+            "conditional"
+          ]
+        }
+    ]
+}
+
+
+
+ 

@@ -1,0 +1,109 @@
+{
+  "reference_status": "proposed_researcher_reference_requires_team_review",
+  "note": "Difference is not proof of classification error; human review required",
+  "policies": [
+    {
+      "policy_id": "v1_detailed",
+      "source_file": "v1_detailed_coded.json",
+      "schema_and_evidence_valid": true,
+      "validation_errors": [],
+      "semantic_review_flags": [
+        "HS-01: email coded although the excerpt never mentions email or an address; review"
+      ],
+      "reference_differences": [
+        {
+          "rule_id": "HS-01",
+          "model_value": [
+            "office_hours",
+            "email",
+            "ta_support"
+          ],
+          "review_draft_value": [
+            "office_hours",
+            "ta_support"
+          ]
+        },
+        {
+          "rule_id": "HS-04",
+          "model_value": "implied",
+          "review_draft_value": "explicit"
+        },
+        {
+          "rule_id": "HS-07",
+          "model_value": "absent",
+          "review_draft_value": "present"
+        }
+      ],
+      "difference_count": 3
+    },
+    {
+      "policy_id": "v2_website",
+      "source_file": "v2_website_coded.json",
+      "schema_and_evidence_valid": true,
+      "validation_errors": [],
+      "semantic_review_flags": [],
+      "reference_differences": [
+        {
+          "rule_id": "HS-03a",
+          "model_value": "not stated",
+          "review_draft_value": "partially_available"
+        }
+      ],
+      "difference_count": 1
+    },
+    {
+      "policy_id": "v3_schedule",
+      "source_file": "v3_schedule_coded.json",
+      "schema_and_evidence_valid": true,
+      "validation_errors": [],
+      "semantic_review_flags": [
+        "HS-01: email coded although the excerpt never mentions email or an address; review",
+        "HS-03b: appointments offered but no booking steps detected; review procedure_stated"
+      ],
+      "reference_differences": [
+        {
+          "rule_id": "HS-01",
+          "model_value": [
+            "office_hours",
+            "email"
+          ],
+          "review_draft_value": [
+            "office_hours"
+          ]
+        },
+        {
+          "rule_id": "HS-03a",
+          "model_value": "available",
+          "review_draft_value": "partially_available"
+        },
+        {
+          "rule_id": "HS-03b",
+          "model_value": "procedure_stated",
+          "review_draft_value": "unclear"
+        }
+      ],
+      "difference_count": 3
+    },
+    {
+      "policy_id": "v4_support",
+      "source_file": "v4_support_coded.json",
+      "schema_and_evidence_valid": true,
+      "validation_errors": [],
+      "semantic_review_flags": [],
+      "reference_differences": [
+        {
+          "rule_id": "HS-05",
+          "model_value": [
+            "concept_clarification",
+            "general_mentoring"
+          ],
+          "review_draft_value": [
+            "assignment_help",
+            "general_mentoring"
+          ]
+        }
+      ],
+      "difference_count": 1
+    }
+  ]
+}
